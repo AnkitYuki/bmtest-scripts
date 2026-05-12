@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  genai-eval:
+    build: .
+    container_name: genai-evaluator
+    volumes:
+      - ./outputs:/app/outputs
+      - ./reports:/app/reports
+      - ./data:/app/data
+    environment:
+      - CONFIG_PATH=app/config.yaml

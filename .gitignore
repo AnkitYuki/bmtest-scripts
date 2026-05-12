@@ -1,0 +1,5 @@
+app/data/
+app/outputs/
+app/backup/
+app/__pycache__/
+archive/
