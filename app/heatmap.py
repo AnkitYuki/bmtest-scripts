@@ -3,7 +3,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 import pandas as pd
 
-def generate_heatmap(results_path):
+def generate_heatmap(results_path, png_f):
     df = pd.read_csv(results_path)
 
     pivot = df.pivot_table(
@@ -15,4 +15,4 @@ def generate_heatmap(results_path):
     sns.heatmap(pivot, cmap="Reds")
     plt.title("Hallucination Heatmap")
     plt.tight_layout()
-    plt.savefig("outputs/hallucination_heatmap.png")
+    plt.savefig(f"{png_f}")

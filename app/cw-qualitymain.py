@@ -43,6 +43,9 @@ def main():
     # Reconstruct the precise timestamp for the metadata (YYYY-MM-DDTHH:MM:SS)
     test_run_timestamp = now.strftime("%Y-%m-%dT%H:%M:%S")
 
+    os.makedirs("outputs/results", exist_ok=True)
+    os.makedirs("outputs/reports", exist_ok=True)
+   
     metadata_file = "__METADATA__.json"
     if os.path.exists(metadata_file):
         try:
@@ -53,7 +56,7 @@ def main():
             metadata['testRunTimestamp'] = test_run_timestamp
         
             # Save updated metadata to the final destination
-            with open(f"{run_id}_metadata.json", 'w') as f:
+            with open(f"outputs/results/{run_id}_metadata.json", 'w') as f:
                 json.dump(metadata, f)
             print(f"Updated metadata saved to: {run_id}_metadata.json")
         except Exception as e:
@@ -150,23 +153,22 @@ def main():
     # 2. Create Strict Dataframe for CSV
     df_strict = df_internal[STRICT_COLUMNS]
 
-#    os.makedirs("outputs/results", exist_ok=True)
-#    os.makedirs("outputs/reports", exist_ok=True)
-    csv_f = f"{run_id}_quality.csv"
-    pdf_f = f"{run_id}_report.pdf"
-    
+    csv_f = f"outputs/results/{run_id}_quality.csv"
+    pdf_f = f"outputs/reports/{run_id}_report.pdf"
+    png_f = f"outputs/reports/{run_id}_hallucination_heatmap.png"
+
     # Save the strict 39-column CSV
     df_strict.to_csv(csv_f, index=False)
     print(f"\n✅ Evaluation Complete. CSV saved to: {csv_f}")
-    
+    print(f"\n✅ Updated metadata saved to: {run_id}_metadata.json")
     print("--- Generating Visual Artifacts ---")
     try:
         # Use a temporary combined CSV for tools so they have the text and model names they need
         temp_tool_csv = csv_f + ".tmp"
         df_internal.to_csv(temp_tool_csv, index=False)
-        
-        generate_heatmap(temp_tool_csv)
-        print(f"Generated heatmap to {csv_f.replace('.csv', '.png')}")
+
+        generate_heatmap(temp_tool_csv, png_f)
+        print(f"Generated heatmap to {png_f}")
         
         generate_pdf_report(temp_tool_csv, pdf_f)
         print(f"Generated PDF report to {pdf_f}")
@@ -174,42 +176,6 @@ def main():
         print("✅ Visual reports generated successfully.")
     except Exception as e:
         print(f"❌ Artifact generation error: {e}")
-
-    """
-    # --- S3 Upload Section (NOW PROPERLY INSIDE main) ---
-    # We look for "yes" or "no" from the environment variable
-    mock_env = os.getenv("MOCK_RUN", "no").lower()
-    is_mock = (mock_env == "yes")
-    
-    BUCKET_NAME = "your-s3-bucket-name"  # <--- BE SURE TO CHANGE THIS
-    S3_PATH = f"quality_results/{run_id}"
-
-    print(f"--- S3 Sync Start (Mock: {mock_env.upper()}) ---")
-    try:
-        # 1. Upload CSV
-        upload_to_s3(csv_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(csv_f)}", is_mock)
-        
-        # 2. Upload PDF
-        if os.path.exists(pdf_f):
-            upload_to_s3(pdf_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(pdf_f)}", is_mock)
-            
-        # 3. Upload Heatmap
-        png_f = csv_f.replace(".csv", ".png")
-        if os.path.exists(png_f):
-            upload_to_s3(png_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(png_f)}", is_mock)
-            
-        print("✅ S3 Sync Process Finished.")
-    except Exception as e:
-        print(f"⚠️ S3 Error: {e}")
-
-    # This function stays outside main as a helper
-def upload_to_s3(local_file, bucket, key, mock_run=False):
-    if mock_run:
-        print(f"[MOCK RUN] Skipping S3 upload: {local_file}")
-        return
-    import boto3 # Ensure it's imported
-    boto3.client("s3").upload_file(local_file, bucket, key)
-    """
 
 if __name__ == "__main__":
     main()
