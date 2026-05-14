@@ -1,7 +1,8 @@
 import yaml, os, json, warnings, logging
+import sys
 import pandas as pd
 import numpy as np
-import boto3
+#import boto3
 from datetime import datetime, timezone
 
 # --- SILENCE TRANSFORMERS ---
@@ -30,6 +31,35 @@ STRICT_COLUMNS = [
 ]
 
 def main():
+    if len(sys.argv) < 2:
+        print("Error: Missing run_id argument.")
+        print("Usage: sudo python3 upload_s3.py <run_id>")
+        sys.exit(1)
+
+    run_id = sys.argv[1]
+
+    # --- PART A: Update __METADATA__.json ---
+    now = datetime.now()
+    # Reconstruct the precise timestamp for the metadata (YYYY-MM-DDTHH:MM:SS)
+    test_run_timestamp = now.strftime("%Y-%m-%dT%H:%M:%S")
+
+    metadata_file = "__METADATA__.json"
+    if os.path.exists(metadata_file):
+        try:
+            with open(metadata_file, 'r') as f:
+                metadata = json.load(f)
+        
+            metadata['run_id'] = run_id
+            metadata['testRunTimestamp'] = test_run_timestamp
+        
+            # Save updated metadata to the final destination
+            with open(f"{run_id}_metadata.json", 'w') as f:
+                json.dump(metadata, f)
+            print(f"Updated metadata saved to: {run_id}_metadata.json")
+        except Exception as e:
+            print(f"Error updating metadata: {e}")
+    # ---
+
     with open("config.yaml", "r") as f:
         config = yaml.safe_load(f)
     
@@ -54,7 +84,7 @@ def main():
     quality_eval = QualityMetrics()
     judge = LLMJudge(jdg_cfg['judge_model_url'], jdg_cfg['name'])
     results = []
-    run_id = f"vllm-xeon6-q-{datetime.now().strftime('%Y-%m-%dT%H%M')}"
+#    run_id = f"vllm-xeon6-q-{datetime.now().strftime('%Y-%m-%dT%H%M')}"
     
     for item in dataset:
         print("Sending prompt ================")
@@ -120,10 +150,10 @@ def main():
     # 2. Create Strict Dataframe for CSV
     df_strict = df_internal[STRICT_COLUMNS]
 
-    os.makedirs("outputs/results", exist_ok=True)
-    os.makedirs("outputs/reports", exist_ok=True)
-    csv_f = f"outputs/results/{run_id}_quality.csv"
-    pdf_f = f"outputs/reports/{run_id}_report.pdf"
+#    os.makedirs("outputs/results", exist_ok=True)
+#    os.makedirs("outputs/reports", exist_ok=True)
+    csv_f = f"{run_id}_quality.csv"
+    pdf_f = f"{run_id}_report.pdf"
     
     # Save the strict 39-column CSV
     df_strict.to_csv(csv_f, index=False)
@@ -145,6 +175,7 @@ def main():
     except Exception as e:
         print(f"❌ Artifact generation error: {e}")
 
+    """
     # --- S3 Upload Section (NOW PROPERLY INSIDE main) ---
     # We look for "yes" or "no" from the environment variable
     mock_env = os.getenv("MOCK_RUN", "no").lower()
@@ -171,13 +202,14 @@ def main():
     except Exception as e:
         print(f"⚠️ S3 Error: {e}")
 
-# This function stays outside main as a helper
+    # This function stays outside main as a helper
 def upload_to_s3(local_file, bucket, key, mock_run=False):
     if mock_run:
         print(f"[MOCK RUN] Skipping S3 upload: {local_file}")
         return
     import boto3 # Ensure it's imported
     boto3.client("s3").upload_file(local_file, bucket, key)
+    """
 
 if __name__ == "__main__":
     main()

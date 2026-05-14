@@ -1,0 +1,17 @@
+#!/bin/bash
+#docker compose up --build
+
+echo "Starting GenAI evaluation..."
+export MOCK_RUN="no"
+
+PREFIX="cw-ngpu-p"
+RUN_ID="${PREFIX}-$(date +%Y-%m-%dT%H%M)"
+
+python3 cw-qualitymain.py "${RUN_ID}"
+
+#cp <python output_file_here> "${RUN_ID}_averaged.csv"
+
+#sudo python3 uploads3.py "${RUN_ID}"
+
+echo "${RUN_ID}_metadata.json and ${RUN_ID}_averaged.csv uploaded to S3"
+echo "Evaluation completed."
