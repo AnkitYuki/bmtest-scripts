@@ -11,7 +11,7 @@ done
 
 export MOCK_RUN="no"
 
- PREFIX="vllm-xeon6-q"
+ PREFIX="cw-ngpu-q"
 
  RUN_ID="${PREFIX}-$(date +%Y-%m-%dT%H%M)"
 

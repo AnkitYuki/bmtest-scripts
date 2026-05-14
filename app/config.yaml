@@ -9,9 +9,9 @@ datasetConfig:
 
 inference_model:
   endpoint_type: openai_compatible
-  base_url: http://10.4.10.75:6080
+  base_url: http://66.201.5.250:8080
   api_key: "EMPTY"
-  model_name: meta-llama/Meta-Llama-3-8B-Instruct
+  model_name: meta-llama/Llama-3.3-70B-Instruct
 
 judge_model:
   judge_model_url: http://10.4.10.75:5080/v1/chat/completions
