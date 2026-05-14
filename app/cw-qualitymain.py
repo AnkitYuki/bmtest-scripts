@@ -1,6 +1,7 @@
 import yaml, os, json, warnings, logging
 import pandas as pd
 import numpy as np
+import boto3
 from datetime import datetime, timezone
 
 # --- SILENCE TRANSFORMERS ---
@@ -139,11 +140,44 @@ def main():
         
         generate_pdf_report(temp_tool_csv, pdf_f)
         print(f"Generated PDF report to {pdf_f}")
-        
         os.remove(temp_tool_csv) # Clean up
         print("✅ Visual reports generated successfully.")
     except Exception as e:
         print(f"❌ Artifact generation error: {e}")
+
+    # --- S3 Upload Section (NOW PROPERLY INSIDE main) ---
+    # We look for "yes" or "no" from the environment variable
+    mock_env = os.getenv("MOCK_RUN", "no").lower()
+    is_mock = (mock_env == "yes")
+    
+    BUCKET_NAME = "your-s3-bucket-name"  # <--- BE SURE TO CHANGE THIS
+    S3_PATH = f"quality_results/{run_id}"
+
+    print(f"--- S3 Sync Start (Mock: {mock_env.upper()}) ---")
+    try:
+        # 1. Upload CSV
+        upload_to_s3(csv_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(csv_f)}", is_mock)
+        
+        # 2. Upload PDF
+        if os.path.exists(pdf_f):
+            upload_to_s3(pdf_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(pdf_f)}", is_mock)
+            
+        # 3. Upload Heatmap
+        png_f = csv_f.replace(".csv", ".png")
+        if os.path.exists(png_f):
+            upload_to_s3(png_f, BUCKET_NAME, f"{S3_PATH}/{os.path.basename(png_f)}", is_mock)
+            
+        print("✅ S3 Sync Process Finished.")
+    except Exception as e:
+        print(f"⚠️ S3 Error: {e}")
+
+# This function stays outside main as a helper
+def upload_to_s3(local_file, bucket, key, mock_run=False):
+    if mock_run:
+        print(f"[MOCK RUN] Skipping S3 upload: {local_file}")
+        return
+    import boto3 # Ensure it's imported
+    boto3.client("s3").upload_file(local_file, bucket, key)
 
 if __name__ == "__main__":
     main()
