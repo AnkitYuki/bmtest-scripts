@@ -1,0 +1,2105 @@
+{
+    "version": "v2.0",
+    "data": [
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of Germany?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Germany?",
+                            "id": "e3012a4b-7014-4a57-8ba3-10bc47291a01",
+                            "answers": [
+                                {
+                                    "text": "The capital city of Germany is Berlin.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Calculate 15% of 200.",
+                    "qas": [
+                        {
+                            "question": "Calculate 15% of 200.",
+                            "id": "bfa861d2-094c-490f-963d-41a2bc75fd02",
+                            "answers": [
+                                {
+                                    "text": "15% of 200 is 30.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a Python function to check if a number is even.",
+                    "qas": [
+                        {
+                            "question": "Write a Python function to check if a number is even.",
+                            "id": "f8c5b921-12cd-4ef4-ba5e-23ad40b96103",
+                            "answers": [
+                                {
+                                    "text": "def is_even(num):\n    return num % 2 == 0",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the chemical symbol for Gold?",
+                    "qas": [
+                        {
+                            "question": "What is the chemical symbol for Gold?",
+                            "id": "a4d310be-7f5e-43ca-9871-bc015f62da04",
+                            "answers": [
+                                {
+                                    "text": "The chemical symbol for Gold is Au.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "They is going to the store.",
+                    "qas": [
+                        {
+                            "question": "Correct the grammar mistake in this sentence.",
+                            "id": "76ba18bc-cd90-4bf2-a342-9f0e163b4805",
+                            "answers": [
+                                {
+                                    "text": "They are going to the store.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is an antonym for 'benevolent'?",
+                    "qas": [
+                        {
+                            "question": "What is an antonym for 'benevolent'?",
+                            "id": "c71a39bc-39fd-4ef6-b251-54da9d71bc06",
+                            "answers": [
+                                {
+                                    "text": "An antonym for benevolent is malevolent.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the approximate distance from Earth to the Moon?",
+                    "qas": [
+                        {
+                            "question": "What is the approximate distance from Earth to the Moon?",
+                            "id": "da51bc6e-71bd-4cb2-8e1f-bb09516ca007",
+                            "answers": [
+                                {
+                                    "text": "The approximate distance is 384,400 kilometers (238,855 miles).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide a brief definition for the word 'mitigation'.",
+                    "qas": [
+                        {
+                            "question": "Provide a brief definition for the word 'mitigation'.",
+                            "id": "31bfa8cd-11ea-42f1-ba5d-59cc3bf92c08",
+                            "answers": [
+                                {
+                                    "text": "Mitigation refers to the action of reducing the severity, seriousness, or painfulness of something.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the largest ocean on Earth?",
+                    "qas": [
+                        {
+                            "question": "What is the largest ocean on Earth?",
+                            "id": "8fa52bb0-cd31-41fa-bd60-47bfa861bc09",
+                            "answers": [
+                                {
+                                    "text": "The Pacific Ocean is the largest and deepest ocean on Earth.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Apple, Car, Banana, Orange",
+                    "qas": [
+                        {
+                            "question": "Identify the odd one out from the given list.",
+                            "id": "217cbca9-da80-4ef1-a53c-bf5bc19a7410",
+                            "answers": [
+                                {
+                                    "text": "Car",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write an SQL query to select all records from a table named 'users'.",
+                    "qas": [
+                        {
+                            "question": "Write an SQL query to select all records from a table named 'users'.",
+                            "id": "5fa82cb3-19bd-496a-bd4f-ac205bf9d811",
+                            "answers": [
+                                {
+                                    "text": "SELECT * FROM users;",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Name the three branches of the United States government.",
+                    "qas": [
+                        {
+                            "question": "Name the three branches of the United States government.",
+                            "id": "41da8cb1-da05-4ff1-8894-3cbff09df812",
+                            "answers": [
+                                {
+                                    "text": "The three branches are the Legislative, Executive, and Judicial branches.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a haiku about autumn.",
+                    "qas": [
+                        {
+                            "question": "Write a haiku about autumn.",
+                            "id": "3bca89dc-09ff-43b1-8b09-cf8a16db4713",
+                            "answers": [
+                                {
+                                    "text": "Golden leaves float down,\nCrisp wind whispers through the trees,\nWinter comes softly.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the most abundant gas in the Earth's atmosphere?",
+                    "qas": [
+                        {
+                            "question": "What is the most abundant gas in the Earth's atmosphere?",
+                            "id": "e8ba6c11-da2f-4bf1-a83d-3bc9da5e0914",
+                            "answers": [
+                                {
+                                    "text": "Nitrogen is the most abundant gas, making up about 78% of the atmosphere.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Translate 'Good morning' into Spanish.",
+                    "qas": [
+                        {
+                            "question": "Translate 'Good morning' into Spanish.",
+                            "id": "a7bda8c4-cd10-4ff6-9bc5-4de071efac15",
+                            "answers": [
+                                {
+                                    "text": "Buenos días.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "I absolutely hated this movie.",
+                    "qas": [
+                        {
+                            "question": "Classify the sentiment of the text as Positive or Negative.",
+                            "id": "18acbf4a-098a-4cf3-ba44-10ecbc7a6116",
+                            "answers": [
+                                {
+                                    "text": "Negative",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Solve: 5 * (4 + 3)",
+                    "qas": [
+                        {
+                            "question": "Solve: 5 * (4 + 3)",
+                            "id": "f8bac10e-0d12-4cf3-a442-90fbcb431017",
+                            "answers": [
+                                {
+                                    "text": "35",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the main function of a red blood cell?",
+                    "qas": [
+                        {
+                            "question": "What is the main function of a red blood cell?",
+                            "id": "d80fabcd-41ef-42bd-9fbc-092cbd6aef18",
+                            "answers": [
+                                {
+                                    "text": "The main function of a red blood cell is to carry oxygen throughout the body.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the HTML tag used to create a hyperlink?",
+                    "qas": [
+                        {
+                            "question": "What is the HTML tag used to create a hyperlink?",
+                            "id": "ba572cb1-10bc-43fd-a10d-2cb9a4cf3119",
+                            "answers": [
+                                {
+                                    "text": "The <a> tag combined with the href attribute.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the name of the tallest mountain in the world?",
+                    "qas": [
+                        {
+                            "question": "What is the name of the tallest mountain in the world?",
+                            "id": "a98fcbd2-da50-4ff1-a083-dca01fe78a20",
+                            "answers": [
+                                {
+                                    "text": "Mount Everest is the highest mountain above sea level.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Count the vowels in the word 'education'.",
+                    "qas": [
+                        {
+                            "question": "Count the vowels in the word 'education'.",
+                            "id": "41fa8bce-cd02-4bf1-ba43-9fd01efbc221",
+                            "answers": [
+                                {
+                                    "text": "The word 'education' contains 5 vowels (e, u, a, i, o).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the currency of the United Kingdom?",
+                    "qas": [
+                        {
+                            "question": "What is the currency of the United Kingdom?",
+                            "id": "67bda412-dfbc-4bf1-ba0d-acb19de6a222",
+                            "answers": [
+                                {
+                                    "text": "The currency of the United Kingdom is the Pound Sterling (£).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a Python script to reverse a string.",
+                    "qas": [
+                        {
+                            "question": "Write a Python script to reverse a string.",
+                            "id": "fbac89d1-cd11-4df2-a982-1cf0a72c1d23",
+                            "answers": [
+                                {
+                                    "text": "def reverse_string(s):\n    return s[::-1]",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Define what an ecosystem is.",
+                    "qas": [
+                        {
+                            "question": "Define what an ecosystem is.",
+                            "id": "19bfa4c2-df80-4cf1-a832-1bcfa97cd624",
+                            "answers": [
+                                {
+                                    "text": "An ecosystem is a community of living organisms interacting with their non-living environment.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Who wrote 'Romeo and Juliet'?",
+                    "qas": [
+                        {
+                            "question": "Who wrote 'Romeo and Juliet'?",
+                            "id": "cdba8921-70bf-4bf1-a08d-2cbcf9a0e625",
+                            "answers": [
+                                {
+                                    "text": "William Shakespeare wrote Romeo and Juliet.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Convert 50 miles into kilometers.",
+                    "qas": [
+                        {
+                            "question": "Convert 50 miles into kilometers.",
+                            "id": "78bda4c3-cd01-4ff2-a894-3ccdfa9c0e26",
+                            "answers": [
+                                {
+                                    "text": "50 miles is approximately 80.47 kilometers.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The dog barked loudly at the mailman.",
+                    "qas": [
+                        {
+                            "question": "Identify the main verb in the sentence.",
+                            "id": "9facbd7a-41bf-4df1-ba2d-8cbfa612d027",
+                            "answers": [
+                                {
+                                    "text": "barked",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the freezing point of water in Fahrenheit?",
+                    "qas": [
+                        {
+                            "question": "What is the freezing point of water in Fahrenheit?",
+                            "id": "41ba8cd3-da40-4ff6-ba3d-2cba0ef6da28",
+                            "answers": [
+                                {
+                                    "text": "The freezing point of water is 32 degrees Fahrenheit.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Give an example of a renewable energy source.",
+                    "qas": [
+                        {
+                            "question": "Give an example of a renewable energy source.",
+                            "id": "89bacd42-ff01-4cd2-ba4d-2cbfa86cde29",
+                            "answers": [
+                                {
+                                    "text": "Solar energy is an example of a renewable energy source.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Mushroom",
+                    "qas": [
+                        {
+                            "question": "Classify the item as Living or Non-living.",
+                            "id": "a8fbcda1-01ff-4dd2-b7bc-3cbfa06da730",
+                            "answers": [
+                                {
+                                    "text": "Living",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a line of JavaScript code to display an alert box with 'Hello World'.",
+                    "qas": [
+                        {
+                            "question": "Write a line of JavaScript code to display an alert box with 'Hello World'.",
+                            "id": "4bcf0da3-1bfd-4df1-8bc4-9cbdca0e7231",
+                            "answers": [
+                                {
+                                    "text": "alert('Hello World');",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "In what year did World War II end?",
+                    "qas": [
+                        {
+                            "question": "In what year did World War II end?",
+                            "id": "78bacda1-cd02-4ff1-ab22-3cbfa916da32",
+                            "answers": [
+                                {
+                                    "text": "World War II ended in 1945.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The chef cooked the meal.",
+                    "qas": [
+                        {
+                            "question": "Rewrite this sentence in the passive voice.",
+                            "id": "9fabcd21-da40-41ff-a8c3-3cbfa216da33",
+                            "answers": [
+                                {
+                                    "text": "The meal was cooked by the chef.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the name of the process where a liquid turns into a gas?",
+                    "qas": [
+                        {
+                            "question": "What is the name of the process where a liquid turns into a gas?",
+                            "id": "a4bcda01-01ff-4ff2-a843-cda91eb0da34",
+                            "answers": [
+                                {
+                                    "text": "The process is known as evaporation or vaporization.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "[1, 3, 4, 7, 9]",
+                    "qas": [
+                        {
+                            "question": "Find the median value of the sorted list.",
+                            "id": "18facd3a-da10-4bf2-a392-cbfa016e0935",
+                            "answers": [
+                                {
+                                    "text": "4",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of Australia?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Australia?",
+                            "id": "78bda4c1-cd02-4ff1-a83d-3bcda819da36",
+                            "answers": [
+                                {
+                                    "text": "The capital of Australia is Canberra.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide 3 examples of foods that contain healthy dietary fats.",
+                    "qas": [
+                        {
+                            "question": "Provide 3 examples of foods that contain healthy dietary fats.",
+                            "id": "9facbd12-cd10-4ff1-ba2d-2cbfa8619237",
+                            "answers": [
+                                {
+                                    "text": "Avocados, olive oil, and almonds.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What does HTTP stand for?",
+                    "qas": [
+                        {
+                            "question": "What does HTTP stand for?",
+                            "id": "ba7fcda3-01ff-4dd1-ba2d-cbfa09e74138",
+                            "answers": [
+                                {
+                                    "text": "HTTP stands for Hypertext Transfer Protocol.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Explain the concept of 'opportunity cost'.",
+                    "qas": [
+                        {
+                            "question": "Explain the concept of 'opportunity cost'.",
+                            "id": "fa8bc01d-da40-4ff1-a39c-bc0ea716da39",
+                            "answers": [
+                                {
+                                    "text": "Opportunity cost is the potential benefit lost when one alternative is chosen over another.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "definitly",
+                    "qas": [
+                        {
+                            "question": "Correct the spelling of the provided word.",
+                            "id": "31facbd4-01ff-4ff2-a83d-2cbfa916ea40",
+                            "answers": [
+                                {
+                                    "text": "definitely",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a Python function to find the maximum value in a list.",
+                    "qas": [
+                        {
+                            "question": "Write a Python function to find the maximum value in a list.",
+                            "id": "ef8bcda2-01df-4bf2-a394-1cbfa0167d41",
+                            "answers": [
+                                {
+                                    "text": "def get_max(lst):\n    return max(lst)",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the atomic number of Hydrogen?",
+                    "qas": [
+                        {
+                            "question": "What is the atomic number of Hydrogen?",
+                            "id": "a4bcda31-01ff-42bd-a831-2cbfa016e242",
+                            "answers": [
+                                {
+                                    "text": "The atomic number of Hydrogen is 1.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The mandatory meeting is scheduled for October 12, 2024.",
+                    "qas": [
+                        {
+                            "question": "Extract the date from the sentence.",
+                            "id": "78bac10d-cd40-4ff1-ba2d-3cbfa061ea43",
+                            "answers": [
+                                {
+                                    "text": "October 12, 2024",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Who painted the Mona Lisa?",
+                    "qas": [
+                        {
+                            "question": "Who painted the Mona Lisa?",
+                            "id": "18fbcda3-cd40-41fd-ba2d-2cbfa861da44",
+                            "answers": [
+                                {
+                                    "text": "Leonardo da Vinci painted the Mona Lisa.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the square root of 144?",
+                    "qas": [
+                        {
+                            "question": "What is the square root of 144?",
+                            "id": "bcda10fd-cd20-4ff1-a83d-3cbfa016ea45",
+                            "answers": [
+                                {
+                                    "text": "12",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The championship trophy was won by the local team.",
+                    "qas": [
+                        {
+                            "question": "Rewrite this sentence using the active voice.",
+                            "id": "ef8bcda4-10ff-4bd2-a831-2cbfa9167d46",
+                            "answers": [
+                                {
+                                    "text": "The local team won the championship trophy.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Mars, Jupiter, Venus, Moon",
+                    "qas": [
+                        {
+                            "question": "Identify the item that doesn't fit the category.",
+                            "id": "a4bcda10-df20-4ff1-ba2d-3cbfa061ea47",
+                            "answers": [
+                                {
+                                    "text": "Moon (It is a natural satellite, while the others are planets)",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the primary function of the large intestine?",
+                    "qas": [
+                        {
+                            "question": "What is the primary function of the large intestine?",
+                            "id": "f8bcda01-cd30-4ff1-ba2d-2cbfa861ea48",
+                            "answers": [
+                                {
+                                    "text": "The primary function is the absorption of water and salts from material that has not been digested as food.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What CSS property is used to change the background color of an element?",
+                    "qas": [
+                        {
+                            "question": "What CSS property is used to change the background color of an element?",
+                            "id": "78bacd01-df10-4ff2-a832-3cbfa016da49",
+                            "answers": [
+                                {
+                                    "text": "background-color",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of Canada?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Canada?",
+                            "id": "cdba4012-df20-4ff1-b83c-2cbfa016da50",
+                            "answers": [
+                                {
+                                    "text": "Ottawa is the capital city of Canada.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Name the planet closest to the Sun.",
+                    "qas": [
+                        {
+                            "question": "Name the planet closest to the Sun.",
+                            "id": "9facbd10-da20-4ff1-ba2d-3cbfa016da51",
+                            "answers": [
+                                {
+                                    "text": "Mercury is the planet closest to the Sun.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Solve for y: 3y - 7 = 14",
+                    "qas": [
+                        {
+                            "question": "Solve for y: 3y - 7 = 14",
+                            "id": "41ba8cd4-da20-4ff1-ba3d-2cbfa016da52",
+                            "answers": [
+                                {
+                                    "text": "y = 7",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide a synonym for the word 'difficult'.",
+                    "qas": [
+                        {
+                            "question": "Provide a synonym for the word 'difficult'.",
+                            "id": "89bacd10-ff20-4cd1-ba2d-2cbfa861da53",
+                            "answers": [
+                                {
+                                    "text": "Challenging",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is a prime number?",
+                    "qas": [
+                        {
+                            "question": "What is a prime number?",
+                            "id": "a8fbcda2-01ff-4dd1-b7bc-3cbfa061da54",
+                            "answers": [
+                                {
+                                    "text": "A prime number is a whole number greater than 1 whose only divisors are 1 and itself.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Translate 'Thank you very much' into French.",
+                    "qas": [
+                        {
+                            "question": "Translate 'Thank you very much' into French.",
+                            "id": "4bcf0da4-1bfd-4df2-8bc4-9cbdca017d55",
+                            "answers": [
+                                {
+                                    "text": "Merci beaucoup.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The service was okay, but the food was fantastic.",
+                    "qas": [
+                        {
+                            "question": "Classify the sentiment of the text.",
+                            "id": "78bacda2-cd01-4ff2-ab22-3cbfa916da56",
+                            "answers": [
+                                {
+                                    "text": "Positive (due to the emphatic praise of the food).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a Python code block to calculate a factorial using recursion.",
+                    "qas": [
+                        {
+                            "question": "Write a Python code block to calculate a factorial using recursion.",
+                            "id": "9fabcd22-da40-41ff-a8c4-3cbfa216da57",
+                            "answers": [
+                                {
+                                    "text": "def factorial(n):\n    return 1 if n <= 1 else n * factorial(n - 1)",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Who discovered penicillin?",
+                    "qas": [
+                        {
+                            "question": "Who discovered penicillin?",
+                            "id": "a4bcda02-01ff-4ff1-a843-cda91eb0da58",
+                            "answers": [
+                                {
+                                    "text": "Alexander Fleming discovered penicillin in 1928.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of Brazil?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Brazil?",
+                            "id": "18facd3b-da10-4bf1-a392-cbfa016e0959",
+                            "answers": [
+                                {
+                                    "text": "The capital city of Brazil is Brasília.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Define the word 'biodegradable'.",
+                    "qas": [
+                        {
+                            "question": "Define the word 'biodegradable'.",
+                            "id": "78bda4c2-cd01-4ff1-a83d-3bcda819da60",
+                            "answers": [
+                                {
+                                    "text": "Biodegradable refers to a substance capable of being decomposed by bacteria or other living organisms.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the largest mammal in the world?",
+                    "qas": [
+                        {
+                            "question": "What is the largest mammal in the world?",
+                            "id": "9facbd13-cd10-4ff2-ba2d-2cbfa8619261",
+                            "answers": [
+                                {
+                                    "text": "The blue whale is the largest mammal in the world.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Read The Fine Manual",
+                    "qas": [
+                        {
+                            "question": "Create an acronym for the given phrase.",
+                            "id": "ba7fcda4-01ff-4dd2-ba2d-cbfa09e74162",
+                            "answers": [
+                                {
+                                    "text": "RTFM",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "She wore a beautiful blue dress.",
+                    "qas": [
+                        {
+                            "question": "Identify the adjectives in the sentence.",
+                            "id": "fa8bc01e-da40-4ff2-a39c-bc0ea716da63",
+                            "answers": [
+                                {
+                                    "text": "beautiful, blue",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the mathematical formula for the area of a rectangle?",
+                    "qas": [
+                        {
+                            "question": "What is the mathematical formula for the area of a rectangle?",
+                            "id": "31facbd5-01ff-4ff1-a83d-2cbfa916ea64",
+                            "answers": [
+                                {
+                                    "text": "Area = length * width",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What does RAM stand for in computer hardware systems?",
+                    "qas": [
+                        {
+                            "question": "What does RAM stand for in computer hardware systems?",
+                            "id": "ef8bcda3-01df-4bf1-a394-1cbfa0167d65",
+                            "answers": [
+                                {
+                                    "text": "RAM stands for Random Access Memory.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Name 3 distinct countries located in Africa.",
+                    "qas": [
+                        {
+                            "question": "Name 3 distinct countries located in Africa.",
+                            "id": "a4bcda32-01ff-42bd-a832-2cbfa016e266",
+                            "answers": [
+                                {
+                                    "text": "Nigeria, Kenya, and Egypt.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Convert 100 meters to centimeters.",
+                    "qas": [
+                        {
+                            "question": "Convert 100 meters to centimeters.",
+                            "id": "78bac10e-cd40-4ff2-ba2d-3cbfa061ea67",
+                            "answers": [
+                                {
+                                    "text": "10,000 centimeters.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Me and him went to the park.",
+                    "qas": [
+                        {
+                            "question": "Fix the grammar error in the provided text.",
+                            "id": "18fbcda4-cd40-41fd-ba2d-2cbfa861da68",
+                            "answers": [
+                                {
+                                    "text": "He and I went to the park.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the primary fruit ingredient used in traditional guacamole?",
+                    "qas": [
+                        {
+                            "question": "What is the primary fruit ingredient used in traditional guacamole?",
+                            "id": "bcda10fd-cd20-4ff2-a83d-3cbfa016ea69",
+                            "answers": [
+                                {
+                                    "text": "Avocado",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write an SQL query to delete a user record where id equals 5.",
+                    "qas": [
+                        {
+                            "question": "Write an SQL query to delete a user record where id equals 5.",
+                            "id": "ef8bcda5-10ff-4bd1-a831-2cbfa9167d70",
+                            "answers": [
+                                {
+                                    "text": "DELETE FROM users WHERE id = 5;",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Who was the first President of the United States?",
+                    "qas": [
+                        {
+                            "question": "Who was the first President of the United States?",
+                            "id": "a4bcda11-df20-4ff2-ba2d-3cbfa061ea71",
+                            "answers": [
+                                {
+                                    "text": "George Washington was the first President of the United States.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide a single word synonym for 'innovative'.",
+                    "qas": [
+                        {
+                            "question": "Provide a single word synonym for 'innovative'.",
+                            "id": "f8bcda02-cd30-4ff2-ba2d-2cbfa861ea72",
+                            "answers": [
+                                {
+                                    "text": "Creative",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is considered the hardest natural mineral substance on Earth?",
+                    "qas": [
+                        {
+                            "question": "What is considered the hardest natural mineral substance on Earth?",
+                            "id": "78bacd02-df10-4ff1-a832-3cbfa016da73",
+                            "answers": [
+                                {
+                                    "text": "Diamond is the hardest natural substance.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a line of Python code to merge two dictionary instances called dict1 and dict2.",
+                    "qas": [
+                        {
+                            "question": "Write a line of Python code to merge two dictionary instances called dict1 and dict2.",
+                            "id": "cdba4013-df20-4ff2-b83c-2cbfa016da74",
+                            "answers": [
+                                {
+                                    "text": "merged_dict = {**dict1, **dict2}",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide a standard professional email opening line text string.",
+                    "qas": [
+                        {
+                            "question": "Provide a standard professional email opening line text string.",
+                            "id": "9facbd11-da20-4ff2-ba2d-3cbfa016da75",
+                            "answers": [
+                                {
+                                    "text": "I hope this email finds you well.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of Egypt?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Egypt?",
+                            "id": "41ba8cd5-da20-4ff2-ba3d-2cbfa016da76",
+                            "answers": [
+                                {
+                                    "text": "Cairo is the capital city of Egypt.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Evaluate: 12 + 4 * 2",
+                    "qas": [
+                        {
+                            "question": "Evaluate: 12 + 4 * 2",
+                            "id": "89bacd11-ff20-4cd2-ba2d-2cbfa861da77",
+                            "answers": [
+                                {
+                                    "text": "20 (using standard order of operations).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The children played happily in the sandbox.",
+                    "qas": [
+                        {
+                            "question": "Identify the grammatical subject of this sentence statement.",
+                            "id": "a8fbcda3-01ff-4dd2-b7bc-3cbfa061da78",
+                            "answers": [
+                                {
+                                    "text": "The children",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Define 'quantum computing' in one concise sentence.",
+                    "qas": [
+                        {
+                            "question": "Define 'quantum computing' in one concise sentence.",
+                            "id": "4bcf0da5-1bfd-4df1-8bc4-9cbdca017d79",
+                            "answers": [
+                                {
+                                    "text": "Quantum computing is a field of computing focused on developing technology based on the principles of quantum theory.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Explain the greenhouse effect.",
+                    "qas": [
+                        {
+                            "question": "Explain the greenhouse effect.",
+                            "id": "78bacda3-cd01-4ff1-ab22-3cbfa916da80",
+                            "answers": [
+                                {
+                                    "text": "The greenhouse effect is the trapping of the sun's warmth in a planet's lower atmosphere due to the greater transparency of the atmosphere to visible radiation from the sun than to infrared radiation emitted from the planet's surface.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Iron, Rose, Eagle",
+                    "qas": [
+                        {
+                            "question": "Classify into Mineral, Plant, or Animal labels respectively.",
+                            "id": "9fabcd23-da40-41ff-a8c4-3cbfa216da81",
+                            "answers": [
+                                {
+                                    "text": "Iron: Mineral, Rose: Plant, Eagle: Animal.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the standard HTML tag used to instantiate an ordered list block structure?",
+                    "qas": [
+                        {
+                            "question": "What is the standard HTML tag used to instantiate an ordered list block structure?",
+                            "id": "a4bcda03-01ff-4ff2-a843-cda91eb0da82",
+                            "answers": [
+                                {
+                                    "text": "The <ol> tag.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the capital city of India?",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of India?",
+                            "id": "18facd3c-da10-4bf2-a392-cbfa016e0983",
+                            "answers": [
+                                {
+                                    "text": "New Delhi is the capital city of India.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Name the four inner planets of our solar system configuration matrix.",
+                    "qas": [
+                        {
+                            "question": "Name the four inner planets of our solar system configuration matrix.",
+                            "id": "78bda4c3-cd01-4ff2-a83d-3bcda819da84",
+                            "answers": [
+                                {
+                                    "text": "Mercury, Venus, Earth, and Mars.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "[10, 20, 30, 40]",
+                    "qas": [
+                        {
+                            "question": "Find the mathematical average mean calculation score.",
+                            "id": "9facbd14-cd10-4ff1-ba2d-2cbfa8619285",
+                            "answers": [
+                                {
+                                    "text": "25",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Who developed the physics-based special theory of relativity framework?",
+                    "qas": [
+                        {
+                            "question": "Who developed the physics-based special theory of relativity framework?",
+                            "id": "ba7fcda5-01ff-4dd1-ba2d-cbfa09e74186",
+                            "answers": [
+                                {
+                                    "text": "Albert Einstein developed it.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the exact common molecular chemical structural formula for liquid pure water?",
+                    "qas": [
+                        {
+                            "question": "What is the exact common molecular chemical structural formula for liquid pure water?",
+                            "id": "fa8bc01f-da40-4ff1-a39c-bc0ea716da87",
+                            "answers": [
+                                {
+                                    "text": "H2O",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a short Python list comprehension line syntax pattern to extract and filter only odd numerical values.",
+                    "qas": [
+                        {
+                            "question": "Write a short Python list comprehension line syntax pattern to extract and filter only odd numerical values.",
+                            "id": "31facbd6-01ff-4ff1-a83d-2cbfa916ea88",
+                            "answers": [
+                                {
+                                    "text": "[x for x in lst if x % 2 != 0]",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Translate 'Goodbye' directly into the German language statement output.",
+                    "qas": [
+                        {
+                            "question": "Translate 'Goodbye' directly into the German language statement output.",
+                            "id": "ef8bcda4-01df-4bf1-a394-1cbfa0167d89",
+                            "answers": [
+                                {
+                                    "text": "Auf Wiedersehen.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "She runs a marathon.",
+                    "qas": [
+                        {
+                            "question": "Rewrite the current statement using traditional past tense structural forms.",
+                            "id": "a4bcda33-01ff-42bd-a832-2cbfa016e290",
+                            "answers": [
+                                {
+                                    "text": "She ran a marathon.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the official currency denomination code or token for the sovereign nation of Japan?",
+                    "qas": [
+                        {
+                            "question": "What is the official currency denomination code or token for the sovereign nation of Japan?",
+                            "id": "78bac10f-cd40-4ff1-ba2d-3cbfa061ea91",
+                            "answers": [
+                                {
+                                    "text": "The Japanese Yen (¥).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the medical anatomy label name for the specific bone located in the human thigh region?",
+                    "qas": [
+                        {
+                            "question": "What is the medical anatomy label name for the specific bone located in the human thigh region?",
+                            "id": "18fbcda5-cd40-41fd-ba2d-2cbfa861da92",
+                            "answers": [
+                                {
+                                    "text": "Femur",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Provide a brief literary explanation definition string of a metaphor.",
+                    "qas": [
+                        {
+                            "question": "Provide a brief literary explanation definition string of a metaphor.",
+                            "id": "bcda10fd-cd20-4ff1-a83d-3cbfa016ea93",
+                            "answers": [
+                                {
+                                    "text": "A metaphor is a figure of speech that directly compares one thing to another for rhetorical effect without using 'like' or 'as'.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Write a snippet of client-side JavaScript execution logic to fetch and select an element using its literal structural ID marker identifier string.",
+                    "qas": [
+                        {
+                            "question": "Write a snippet of client-side JavaScript execution logic to fetch and select an element using its literal structural ID marker identifier string.",
+                            "id": "ef8bcda6-10ff-4bd1-a831-2cbfa9167d94",
+                            "answers": [
+                                {
+                                    "text": "document.getElementById('elementID');",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the primary capital administrative city designation of the country of South Africa?",
+                    "qas": [
+                        {
+                            "question": "What is the primary capital administrative city designation of the country of South Africa?",
+                            "id": "a4bcda12-df20-4ff1-ba2d-3cbfa061ea95",
+                            "answers": [
+                                {
+                                    "text": "South Africa has three capital cities: Pretoria (administrative), Cape Town (legislative), and Bloemfontein (judicial).",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "List 3 primary standard meteorological classification labels for distinct visible cloud formation matrix states.",
+                    "qas": [
+                        {
+                            "question": "List 3 primary standard meteorological classification labels for distinct visible cloud formation matrix states.",
+                            "id": "f8bcda03-cd30-4ff1-ba2d-2cbfa861ea96",
+                            "answers": [
+                                {
+                                    "text": "Cumulus, Stratus, and Cirrus.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Solve algebraically for the exact value of x given the linear system relation equation: x / 4 = 12",
+                    "qas": [
+                        {
+                            "question": "Solve algebraically for the exact value of x given the linear system relation equation: x / 4 = 12",
+                            "id": "78bacd03-df10-4ff1-a832-3cbfa016da97",
+                            "answers": [
+                                {
+                                    "text": "x = 48",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Please feel free to contact or call me at 555-0199 anytime during operations hours.",
+                    "qas": [
+                        {
+                            "question": "Extract the specific target text string telephone phone number from the context.",
+                            "id": "cdba4014-df20-4ff1-b83c-2cbfa016da98",
+                            "answers": [
+                                {
+                                    "text": "555-0199",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "What is the primary operational functional biological utility of chlorophyll modules within plant leaf lifeforms?",
+                    "qas": [
+                        {
+                            "question": "What is the primary operational functional biological utility of chlorophyll modules within plant leaf lifeforms?",
+                            "id": "9facbd12-da20-4ff1-ba2d-3cbfa016da99",
+                            "answers": [
+                                {
+                                    "text": "Chlorophyll allows plants to absorb energy from light during the process of photosynthesis.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Create a brief catchy unique tagline catchphrase string artifact for an upcoming eco-friendly reusable metal water bottle product launch initialization step routine.",
+                    "qas": [
+                        {
+                            "question": "Create a brief catchy unique tagline catchphrase string artifact for an upcoming eco-friendly reusable metal water bottle product launch initialization step routine.",
+                            "id": "41ba8cd6-da20-4ff1-ba3d-2cbfa016da10",
+                            "answers": [
+                                {
+                                    "text": "Pure Hydration. Zero Waste. Protect Your Planet With Every Sip.",
+                                    "answer_start": 0
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

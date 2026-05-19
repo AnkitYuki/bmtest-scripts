@@ -69,7 +69,7 @@ def main():
     inf_cfg = config.get("inference_model", {})
     jdg_cfg = config.get("judge_model", {})
     
-    with open("datasets/alpaca_squad_format.json", 'r') as f:
+    with open("datasets/enhanced_squad_100.json", 'r') as f:
         raw_data = json.load(f)
     
     dataset = []
@@ -153,7 +153,7 @@ def main():
     # 2. Create Strict Dataframe for CSV
     df_strict = df_internal[STRICT_COLUMNS]
 
-    csv_f = f"outputs/results/{run_id}_quality.csv"
+    csv_f = f"outputs/results/{run_id}_rundata.csv"
     pdf_f = f"outputs/reports/{run_id}_report.pdf"
     png_f = f"outputs/reports/{run_id}_hallucination_heatmap.png"
 

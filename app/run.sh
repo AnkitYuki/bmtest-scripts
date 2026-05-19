@@ -9,7 +9,7 @@ while true; do
     esac
 done
 
-export MOCK_RUN="no"
+export MOCK_RUN="yes"
 
  PREFIX="cw-ngpu-q"
 
@@ -19,7 +19,7 @@ export MOCK_RUN="no"
 
 if [[ "${MOCK_RUN}" == "no" ]]; then
     sudo python3 uploadS3.py "${RUN_ID}"
-    echo "${RUN_ID}_metadata.json, ${RUN_ID}_quality.csv, ${RUN_ID}_report.pdf to S3, ${RUN_ID}_hallucination_heatmap.png to S3"
+    echo "${RUN_ID}_metadata.json, ${RUN_ID}_rundata.csv, ${RUN_ID}_averaged.csv, ${RUN_ID}_report.pdf to S3, ${RUN_ID}_hallucination_heatmap.png to S3"
 fi
 
 echo "Evaluation completed."
