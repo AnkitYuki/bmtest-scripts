@@ -69,11 +69,11 @@ def main():
     inf_cfg = config.get("inference_model", {})
     jdg_cfg = config.get("judge_model", {})
     
-    with open("datasets/enhanced_squad_100.json", 'r') as f:
+    with open("datasets/alpaca_squad_format.json", 'r') as f:
         raw_data = json.load(f)
     
     dataset = []
-    for entry in raw_data.get("data", [])[:10]:
+    for entry in raw_data.get("data", []):
         for p in entry.get("paragraphs", []):
             for qa in p.get("qas", []):
                 full_prompt = (
@@ -90,7 +90,10 @@ def main():
 #    run_id = f"vllm-xeon6-q-{datetime.now().strftime('%Y-%m-%dT%H%M')}"
     
     for item in dataset:
-        print("Sending prompt ================")
+        if (item['gt']=="empty"):
+            continue  #Skipping the item if ground truth is missing. 
+        
+        print("\nSending prompt ================")
         print(item['prompt'])
         
         pred = query_model(item["prompt"], inf_cfg['base_url'], inf_cfg['model_name'], inf_cfg['api_key'])
@@ -138,7 +141,6 @@ def main():
             # Compatibility Aliases for tools
             row[k] = val 
 
-        print("Combined:===================", row)
         print("Combined Results ==================")
         print(row)
         results.append(row)
@@ -161,11 +163,28 @@ def main():
     df_strict.to_csv(csv_f, index=False)
     print(f"\n✅ Evaluation Complete. CSV saved to: {csv_f}")
     print(f"\n✅ Updated metadata saved to: {run_id}_metadata.json")
+    
+    # 3.
     print("--- Generating Visual Artifacts ---")
     try:
         # Use a temporary combined CSV for tools so they have the text and model names they need
         temp_tool_csv = csv_f + ".tmp"
         df_internal.to_csv(temp_tool_csv, index=False)
+
+        # Creating Averaged_csv
+        avg_f = csv_f.replace("_rundata.csv", "_averaged.csv")
+        df_strict.to_csv(avg_f, index=False)
+        
+        # Only consider the number columns for averaging.
+        number_columns = df_strict.select_dtypes(include="number").columns.tolist()
+        # Remove "Concurrency column" from averaging computation so that we dont accidently try to average it.  
+        if "concurrency" in number_columns:
+            number_columns.remove("concurrency")
+            
+        df_avg = df_strict.groupby("concurrency", as_index=False)[number_columns].mean()
+        df_avg.insert(0, "run_id", run_id)
+        df_avg.to_csv(avg_f, index=False)
+        print(f"✅ Averaged metrics saved to: {avg_f}")
 
         generate_heatmap(temp_tool_csv, png_f)
         print(f"Generated heatmap to {png_f}")

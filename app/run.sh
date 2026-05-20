@@ -9,7 +9,7 @@ while true; do
     esac
 done
 
-export MOCK_RUN="yes"
+export MOCK_RUN="no"
 
  PREFIX="cw-ngpu-q"
 

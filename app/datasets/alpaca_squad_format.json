@@ -5,14 +5,14 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Capitals cities of the World?",
+                    "context": "Capitals cities of the World.",
                     "qas": [
                         {
-                            "question": "What is the capital city of Pakistan?",
+                            "question": "What is the capital of United Kingdom?",
                             "id": "22f7c827-80d9-4baa-aade-6414a1df2395",
                             "answers": [
                                 {
-                                    "text": "Bhasker.",
+                                    "text": "London",
                                     "answer_start": 0
                                 }
                             ],

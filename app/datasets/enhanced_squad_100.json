@@ -5,14 +5,35 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the capital city of Germany?",
+                    "context": "The Eiffel Tower is located in Paris, France and was completed in 1889.",
                     "qas": [
                         {
-                            "question": "What is the capital city of Germany?",
-                            "id": "e3012a4b-7014-4a57-8ba3-10bc47291a01",
+                            "question": "Where is the Eiffel Tower located and when was it completed?",
+                            "id": "e162758e-332b-4fd2-8639-8b4fa6e927f9",
                             "answers": [
                                 {
-                                    "text": "The capital city of Germany is Berlin.",
+                                    "text": "Paris, France and was completed in 1889.",
+                                    "answer_start": 31
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Photosynthesis is the process used by plants to convert light energy into chemical energy.",
+                    "qas": [
+                        {
+                            "question": "What process do plants use to turn light energy into chemical energy?",
+                            "id": "16ebfdc2-358d-4f3b-94a9-2506363d2c80",
+                            "answers": [
+                                {
+                                    "text": "Photosynthesis",
                                     "answer_start": 0
                                 }
                             ],
@@ -26,14 +47,77 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Calculate 15% of 200.",
+                    "context": "The human heart has four chambers: the right atrium, the left atrium, the right ventricle, and the left ventricle.",
                     "qas": [
                         {
-                            "question": "Calculate 15% of 200.",
-                            "id": "bfa861d2-094c-490f-963d-41a2bc75fd02",
+                            "question": "How many chambers does the human heart have?",
+                            "id": "571573d0-178f-4d79-9d81-e9b57b52f60b",
                             "answers": [
                                 {
-                                    "text": "15% of 200 is 30.",
+                                    "text": "four chambers",
+                                    "answer_start": 20
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Water boils at 100 degrees Celsius or 212 degrees Fahrenheit under standard atmospheric pressure.",
+                    "qas": [
+                        {
+                            "question": "What is the boiling point of water in Celsius?",
+                            "id": "e3a3723f-7501-4a57-8ec8-77d47552bc97",
+                            "answers": [
+                                {
+                                    "text": "100 degrees Celsius",
+                                    "answer_start": 15
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The first digital programmable computer, ENIAC, was completed in 1945.",
+                    "qas": [
+                        {
+                            "question": "In what year was the ENIAC computer completed?",
+                            "id": "b469cd30-d38c-4ddc-ab35-907311b0cf4f",
+                            "answers": [
+                                {
+                                    "text": "1945",
+                                    "answer_start": 65
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Jupiter is the largest planet in our Solar System, primarily composed of hydrogen and helium.",
+                    "qas": [
+                        {
+                            "question": "Which planet is the largest in our Solar System?",
+                            "id": "e8b0aa92-6fc8-4a6d-b402-e903a57c08af",
+                            "answers": [
+                                {
+                                    "text": "Jupiter",
                                     "answer_start": 0
                                 }
                             ],
@@ -47,14 +131,140 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write a Python function to check if a number is even.",
+                    "context": "The Magna Carta was signed by King John in June 1215 at Runnymede.",
                     "qas": [
                         {
-                            "question": "Write a Python function to check if a number is even.",
-                            "id": "f8c5b921-12cd-4ef4-ba5e-23ad40b96103",
+                            "question": "Who signed the Magna Carta and when?",
+                            "id": "32219d0b-9eb9-4455-8dd3-d79ae148fdb3",
                             "answers": [
                                 {
-                                    "text": "def is_even(num):\n    return num % 2 == 0",
+                                    "text": "King John in June 1215",
+                                    "answer_start": 30
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "DNA stands for deoxyribonucleic acid, which carries genetic instructions for living organisms.",
+                    "qas": [
+                        {
+                            "question": "What does the abbreviation DNA stand for?",
+                            "id": "35730803-6fe4-46a5-ab69-d838e6268acf",
+                            "answers": [
+                                {
+                                    "text": "deoxyribonucleic acid",
+                                    "answer_start": 15
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Amazon Rainforest is located in South America and produces roughly 20 percent of the world's oxygen.",
+                    "qas": [
+                        {
+                            "question": "Where is the Amazon Rainforest located?",
+                            "id": "25899158-deb7-493a-89f5-f6b849607d2c",
+                            "answers": [
+                                {
+                                    "text": "South America",
+                                    "answer_start": 36
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Mount Everest is the highest mountain above sea level, located in the Himalayas on the border of Nepal and China.",
+                    "qas": [
+                        {
+                            "question": "Where is Mount Everest located?",
+                            "id": "e1a21228-c907-4406-8391-11e8c69525c3",
+                            "answers": [
+                                {
+                                    "text": "in the Himalayas on the border of Nepal and China",
+                                    "answer_start": 63
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Nile River is traditionally considered the longest river in the world, stretching 6,650 kilometers.",
+                    "qas": [
+                        {
+                            "question": "What is the length of the Nile River?",
+                            "id": "0d9b4bea-19aa-41a3-850e-ca7757310000",
+                            "answers": [
+                                {
+                                    "text": "6,650 kilometers",
+                                    "answer_start": 86
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Light travels at an approximate speed of 299,792 kilometers per second in a vacuum.",
+                    "qas": [
+                        {
+                            "question": "What is the speed of light in a vacuum?",
+                            "id": "8714c4fd-c765-4e10-8236-611e142356f7",
+                            "answers": [
+                                {
+                                    "text": "299,792 kilometers per second",
+                                    "answer_start": 41
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions.",
+                    "qas": [
+                        {
+                            "question": "What is the largest and deepest ocean on Earth?",
+                            "id": "f6cd95f4-aeaa-42d9-8a80-737159fdedfb",
+                            "answers": [
+                                {
+                                    "text": "The Pacific Ocean",
                                     "answer_start": 0
                                 }
                             ],
@@ -68,14 +278,14 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the chemical symbol for Gold?",
+                    "context": "William Shakespeare wrote the famous tragedy Hamlet around the year 1600.",
                     "qas": [
                         {
-                            "question": "What is the chemical symbol for Gold?",
-                            "id": "a4d310be-7f5e-43ca-9871-bc015f62da04",
+                            "question": "Who wrote the tragedy Hamlet?",
+                            "id": "c948d311-fdd9-4243-b687-d99d3a909c44",
                             "answers": [
                                 {
-                                    "text": "The chemical symbol for Gold is Au.",
+                                    "text": "William Shakespeare",
                                     "answer_start": 0
                                 }
                             ],
@@ -89,14 +299,14 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "They is going to the store.",
+                    "context": "The Sahara is the largest hot desert in the world, covering much of Northern Africa.",
                     "qas": [
                         {
-                            "question": "Correct the grammar mistake in this sentence.",
-                            "id": "76ba18bc-cd90-4bf2-a342-9f0e163b4805",
+                            "question": "What is the largest hot desert in the world?",
+                            "id": "9f3c61a7-dadc-4333-b082-9f2851639c8f",
                             "answers": [
                                 {
-                                    "text": "They are going to the store.",
+                                    "text": "The Sahara",
                                     "answer_start": 0
                                 }
                             ],
@@ -110,15 +320,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is an antonym for 'benevolent'?",
+                    "context": "Penicillin, the world's first effective antibiotic, was discovered by Alexander Fleming in 1928.",
                     "qas": [
                         {
-                            "question": "What is an antonym for 'benevolent'?",
-                            "id": "c71a39bc-39fd-4ef6-b251-54da9d71bc06",
+                            "question": "Who discovered penicillin and when?",
+                            "id": "00590a34-fef7-483b-9e53-a06f7ee1e899",
                             "answers": [
                                 {
-                                    "text": "An antonym for benevolent is malevolent.",
-                                    "answer_start": 0
+                                    "text": "Alexander Fleming in 1928",
+                                    "answer_start": 70
                                 }
                             ],
                             "is_impossible": false
@@ -131,15 +341,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the approximate distance from Earth to the Moon?",
+                    "context": "The Great Wall of China was constructed across historical northern borders to protect against nomadic groups.",
                     "qas": [
                         {
-                            "question": "What is the approximate distance from Earth to the Moon?",
-                            "id": "da51bc6e-71bd-4cb2-8e1f-bb09516ca007",
+                            "question": "Why was the Great Wall of China built?",
+                            "id": "bd93ad92-d1c9-4eec-87d0-7eee6195700d",
                             "answers": [
                                 {
-                                    "text": "The approximate distance is 384,400 kilometers (238,855 miles).",
-                                    "answer_start": 0
+                                    "text": "to protect against nomadic groups",
+                                    "answer_start": 75
                                 }
                             ],
                             "is_impossible": false
@@ -152,15 +362,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Provide a brief definition for the word 'mitigation'.",
+                    "context": "The currency used in Japan is the Japanese Yen, symbolized as JPY.",
                     "qas": [
                         {
-                            "question": "Provide a brief definition for the word 'mitigation'.",
-                            "id": "31bfa8cd-11ea-42f1-ba5d-59cc3bf92c08",
+                            "question": "What is the official currency of Japan?",
+                            "id": "828f8cd0-4692-4453-8533-4712a2231198",
                             "answers": [
                                 {
-                                    "text": "Mitigation refers to the action of reducing the severity, seriousness, or painfulness of something.",
-                                    "answer_start": 0
+                                    "text": "Japanese Yen",
+                                    "answer_start": 34
                                 }
                             ],
                             "is_impossible": false
@@ -173,15 +383,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the largest ocean on Earth?",
+                    "context": "Oxygen makes up approximately 21 percent of Earth's atmosphere by volume.",
                     "qas": [
                         {
-                            "question": "What is the largest ocean on Earth?",
-                            "id": "8fa52bb0-cd31-41fa-bd60-47bfa861bc09",
+                            "question": "What percentage of Earth's atmosphere is composed of oxygen?",
+                            "id": "c5e60830-80d6-4c69-93b5-78157a9da65d",
                             "answers": [
                                 {
-                                    "text": "The Pacific Ocean is the largest and deepest ocean on Earth.",
-                                    "answer_start": 0
+                                    "text": "21 percent",
+                                    "answer_start": 30
                                 }
                             ],
                             "is_impossible": false
@@ -194,15 +404,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Apple, Car, Banana, Orange",
+                    "context": "The Declaration of Independence was formally adopted by the Continental Congress on July 4, 1776.",
                     "qas": [
                         {
-                            "question": "Identify the odd one out from the given list.",
-                            "id": "217cbca9-da80-4ef1-a53c-bf5bc19a7410",
+                            "question": "When was the Declaration of Independence adopted?",
+                            "id": "c08fd94d-08cf-41d6-a6af-cee4b95144ac",
                             "answers": [
                                 {
-                                    "text": "Car",
-                                    "answer_start": 0
+                                    "text": "July 4, 1776",
+                                    "answer_start": 84
                                 }
                             ],
                             "is_impossible": false
@@ -215,15 +425,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write an SQL query to select all records from a table named 'users'.",
+                    "context": "A leap year occurs every four years and contains 366 days instead of 365.",
                     "qas": [
                         {
-                            "question": "Write an SQL query to select all records from a table named 'users'.",
-                            "id": "5fa82cb3-19bd-496a-bd4f-ac205bf9d811",
+                            "question": "How many days are in a leap year?",
+                            "id": "509e5847-7e26-476e-bb61-b626612da2ab",
                             "answers": [
                                 {
-                                    "text": "SELECT * FROM users;",
-                                    "answer_start": 0
+                                    "text": "366 days",
+                                    "answer_start": 49
                                 }
                             ],
                             "is_impossible": false
@@ -236,686 +446,56 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Name the three branches of the United States government.",
-                    "qas": [
-                        {
-                            "question": "Name the three branches of the United States government.",
-                            "id": "41da8cb1-da05-4ff1-8894-3cbff09df812",
-                            "answers": [
-                                {
-                                    "text": "The three branches are the Legislative, Executive, and Judicial branches.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Write a haiku about autumn.",
-                    "qas": [
-                        {
-                            "question": "Write a haiku about autumn.",
-                            "id": "3bca89dc-09ff-43b1-8b09-cf8a16db4713",
-                            "answers": [
-                                {
-                                    "text": "Golden leaves float down,\nCrisp wind whispers through the trees,\nWinter comes softly.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the most abundant gas in the Earth's atmosphere?",
-                    "qas": [
-                        {
-                            "question": "What is the most abundant gas in the Earth's atmosphere?",
-                            "id": "e8ba6c11-da2f-4bf1-a83d-3bc9da5e0914",
-                            "answers": [
-                                {
-                                    "text": "Nitrogen is the most abundant gas, making up about 78% of the atmosphere.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Translate 'Good morning' into Spanish.",
-                    "qas": [
-                        {
-                            "question": "Translate 'Good morning' into Spanish.",
-                            "id": "a7bda8c4-cd10-4ff6-9bc5-4de071efac15",
-                            "answers": [
-                                {
-                                    "text": "Buenos días.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "I absolutely hated this movie.",
-                    "qas": [
-                        {
-                            "question": "Classify the sentiment of the text as Positive or Negative.",
-                            "id": "18acbf4a-098a-4cf3-ba44-10ecbc7a6116",
-                            "answers": [
-                                {
-                                    "text": "Negative",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Solve: 5 * (4 + 3)",
-                    "qas": [
-                        {
-                            "question": "Solve: 5 * (4 + 3)",
-                            "id": "f8bac10e-0d12-4cf3-a442-90fbcb431017",
-                            "answers": [
-                                {
-                                    "text": "35",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the main function of a red blood cell?",
-                    "qas": [
-                        {
-                            "question": "What is the main function of a red blood cell?",
-                            "id": "d80fabcd-41ef-42bd-9fbc-092cbd6aef18",
-                            "answers": [
-                                {
-                                    "text": "The main function of a red blood cell is to carry oxygen throughout the body.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the HTML tag used to create a hyperlink?",
-                    "qas": [
-                        {
-                            "question": "What is the HTML tag used to create a hyperlink?",
-                            "id": "ba572cb1-10bc-43fd-a10d-2cb9a4cf3119",
-                            "answers": [
-                                {
-                                    "text": "The <a> tag combined with the href attribute.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the name of the tallest mountain in the world?",
-                    "qas": [
-                        {
-                            "question": "What is the name of the tallest mountain in the world?",
-                            "id": "a98fcbd2-da50-4ff1-a083-dca01fe78a20",
-                            "answers": [
-                                {
-                                    "text": "Mount Everest is the highest mountain above sea level.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Count the vowels in the word 'education'.",
-                    "qas": [
-                        {
-                            "question": "Count the vowels in the word 'education'.",
-                            "id": "41fa8bce-cd02-4bf1-ba43-9fd01efbc221",
-                            "answers": [
-                                {
-                                    "text": "The word 'education' contains 5 vowels (e, u, a, i, o).",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the currency of the United Kingdom?",
-                    "qas": [
-                        {
-                            "question": "What is the currency of the United Kingdom?",
-                            "id": "67bda412-dfbc-4bf1-ba0d-acb19de6a222",
-                            "answers": [
-                                {
-                                    "text": "The currency of the United Kingdom is the Pound Sterling (£).",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Write a Python script to reverse a string.",
-                    "qas": [
-                        {
-                            "question": "Write a Python script to reverse a string.",
-                            "id": "fbac89d1-cd11-4df2-a982-1cf0a72c1d23",
-                            "answers": [
-                                {
-                                    "text": "def reverse_string(s):\n    return s[::-1]",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Define what an ecosystem is.",
-                    "qas": [
-                        {
-                            "question": "Define what an ecosystem is.",
-                            "id": "19bfa4c2-df80-4cf1-a832-1bcfa97cd624",
-                            "answers": [
-                                {
-                                    "text": "An ecosystem is a community of living organisms interacting with their non-living environment.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Who wrote 'Romeo and Juliet'?",
-                    "qas": [
-                        {
-                            "question": "Who wrote 'Romeo and Juliet'?",
-                            "id": "cdba8921-70bf-4bf1-a08d-2cbcf9a0e625",
-                            "answers": [
-                                {
-                                    "text": "William Shakespeare wrote Romeo and Juliet.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Convert 50 miles into kilometers.",
-                    "qas": [
-                        {
-                            "question": "Convert 50 miles into kilometers.",
-                            "id": "78bda4c3-cd01-4ff2-a894-3ccdfa9c0e26",
-                            "answers": [
-                                {
-                                    "text": "50 miles is approximately 80.47 kilometers.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "The dog barked loudly at the mailman.",
-                    "qas": [
-                        {
-                            "question": "Identify the main verb in the sentence.",
-                            "id": "9facbd7a-41bf-4df1-ba2d-8cbfa612d027",
-                            "answers": [
-                                {
-                                    "text": "barked",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the freezing point of water in Fahrenheit?",
-                    "qas": [
-                        {
-                            "question": "What is the freezing point of water in Fahrenheit?",
-                            "id": "41ba8cd3-da40-4ff6-ba3d-2cba0ef6da28",
-                            "answers": [
-                                {
-                                    "text": "The freezing point of water is 32 degrees Fahrenheit.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Give an example of a renewable energy source.",
-                    "qas": [
-                        {
-                            "question": "Give an example of a renewable energy source.",
-                            "id": "89bacd42-ff01-4cd2-ba4d-2cbfa86cde29",
-                            "answers": [
-                                {
-                                    "text": "Solar energy is an example of a renewable energy source.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Mushroom",
-                    "qas": [
-                        {
-                            "question": "Classify the item as Living or Non-living.",
-                            "id": "a8fbcda1-01ff-4dd2-b7bc-3cbfa06da730",
-                            "answers": [
-                                {
-                                    "text": "Living",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Write a line of JavaScript code to display an alert box with 'Hello World'.",
-                    "qas": [
-                        {
-                            "question": "Write a line of JavaScript code to display an alert box with 'Hello World'.",
-                            "id": "4bcf0da3-1bfd-4df1-8bc4-9cbdca0e7231",
-                            "answers": [
-                                {
-                                    "text": "alert('Hello World');",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "In what year did World War II end?",
-                    "qas": [
-                        {
-                            "question": "In what year did World War II end?",
-                            "id": "78bacda1-cd02-4ff1-ab22-3cbfa916da32",
-                            "answers": [
-                                {
-                                    "text": "World War II ended in 1945.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "The chef cooked the meal.",
-                    "qas": [
-                        {
-                            "question": "Rewrite this sentence in the passive voice.",
-                            "id": "9fabcd21-da40-41ff-a8c3-3cbfa216da33",
-                            "answers": [
-                                {
-                                    "text": "The meal was cooked by the chef.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the name of the process where a liquid turns into a gas?",
-                    "qas": [
-                        {
-                            "question": "What is the name of the process where a liquid turns into a gas?",
-                            "id": "a4bcda01-01ff-4ff2-a843-cda91eb0da34",
-                            "answers": [
-                                {
-                                    "text": "The process is known as evaporation or vaporization.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "[1, 3, 4, 7, 9]",
-                    "qas": [
-                        {
-                            "question": "Find the median value of the sorted list.",
-                            "id": "18facd3a-da10-4bf2-a392-cbfa016e0935",
-                            "answers": [
-                                {
-                                    "text": "4",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the capital city of Australia?",
-                    "qas": [
-                        {
-                            "question": "What is the capital city of Australia?",
-                            "id": "78bda4c1-cd02-4ff1-a83d-3bcda819da36",
-                            "answers": [
-                                {
-                                    "text": "The capital of Australia is Canberra.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Provide 3 examples of foods that contain healthy dietary fats.",
-                    "qas": [
-                        {
-                            "question": "Provide 3 examples of foods that contain healthy dietary fats.",
-                            "id": "9facbd12-cd10-4ff1-ba2d-2cbfa8619237",
-                            "answers": [
-                                {
-                                    "text": "Avocados, olive oil, and almonds.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What does HTTP stand for?",
-                    "qas": [
-                        {
-                            "question": "What does HTTP stand for?",
-                            "id": "ba7fcda3-01ff-4dd1-ba2d-cbfa09e74138",
-                            "answers": [
-                                {
-                                    "text": "HTTP stands for Hypertext Transfer Protocol.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Explain the concept of 'opportunity cost'.",
-                    "qas": [
-                        {
-                            "question": "Explain the concept of 'opportunity cost'.",
-                            "id": "fa8bc01d-da40-4ff1-a39c-bc0ea716da39",
-                            "answers": [
-                                {
-                                    "text": "Opportunity cost is the potential benefit lost when one alternative is chosen over another.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "definitly",
-                    "qas": [
-                        {
-                            "question": "Correct the spelling of the provided word.",
-                            "id": "31facbd4-01ff-4ff2-a83d-2cbfa916ea40",
-                            "answers": [
-                                {
-                                    "text": "definitely",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Write a Python function to find the maximum value in a list.",
-                    "qas": [
-                        {
-                            "question": "Write a Python function to find the maximum value in a list.",
-                            "id": "ef8bcda2-01df-4bf2-a394-1cbfa0167d41",
-                            "answers": [
-                                {
-                                    "text": "def get_max(lst):\n    return max(lst)",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "What is the atomic number of Hydrogen?",
-                    "qas": [
-                        {
-                            "question": "What is the atomic number of Hydrogen?",
-                            "id": "a4bcda31-01ff-42bd-a831-2cbfa016e242",
-                            "answers": [
-                                {
-                                    "text": "The atomic number of Hydrogen is 1.",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "The mandatory meeting is scheduled for October 12, 2024.",
-                    "qas": [
-                        {
-                            "question": "Extract the date from the sentence.",
-                            "id": "78bac10d-cd40-4ff1-ba2d-3cbfa061ea43",
-                            "answers": [
-                                {
-                                    "text": "October 12, 2024",
-                                    "answer_start": 0
-                                }
-                            ],
-                            "is_impossible": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "title": "Alpaca_Converted",
-            "paragraphs": [
-                {
-                    "context": "Who painted the Mona Lisa?",
+                    "context": "The Mona Lisa is a half-length portrait painting by Italian artist Leonardo da Vinci.",
                     "qas": [
                         {
                             "question": "Who painted the Mona Lisa?",
-                            "id": "18fbcda3-cd40-41fd-ba2d-2cbfa861da44",
+                            "id": "0efe6645-7e15-4f68-8114-bff4345ee1ed",
                             "answers": [
                                 {
-                                    "text": "Leonardo da Vinci painted the Mona Lisa.",
+                                    "text": "Leonardo da Vinci",
+                                    "answer_start": 67
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The capital city of Australia is Canberra, which was selected as a compromise between Sydney and Melbourne.",
+                    "qas": [
+                        {
+                            "question": "What is the capital city of Australia?",
+                            "id": "e8b0ba61-e1a0-41dd-917e-bf6844a3d481",
+                            "answers": [
+                                {
+                                    "text": "Canberra",
+                                    "answer_start": 33
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Carbon dioxide is absorbed by plants during photosynthesis and released during respiration.",
+                    "qas": [
+                        {
+                            "question": "What gas do plants absorb during photosynthesis?",
+                            "id": "5b74182c-e107-43da-877e-3c00c1ddba4e",
+                            "answers": [
+                                {
+                                    "text": "Carbon dioxide",
                                     "answer_start": 0
                                 }
                             ],
@@ -929,14 +509,119 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the square root of 144?",
+                    "context": "The periodic table arranges chemical elements by their atomic number and electron configurations.",
                     "qas": [
                         {
-                            "question": "What is the square root of 144?",
-                            "id": "bcda10fd-cd20-4ff1-a83d-3cbfa016ea45",
+                            "question": "How are chemical elements arranged on the periodic table?",
+                            "id": "80573aea-eccd-4cf5-bb8e-15f143c79337",
                             "answers": [
                                 {
-                                    "text": "12",
+                                    "text": "by their atomic number and electron configurations",
+                                    "answer_start": 46
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Titanic sank in the North Atlantic Ocean on April 15, 1912, after colliding with an iceberg.",
+                    "qas": [
+                        {
+                            "question": "On what date did the Titanic sink?",
+                            "id": "54f78a0a-19d7-4fcb-803a-ecf103a6a80b",
+                            "answers": [
+                                {
+                                    "text": "April 15, 1912",
+                                    "answer_start": 48
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The three states of matter commonly found on Earth are solid, liquid, and gas.",
+                    "qas": [
+                        {
+                            "question": "What are the three common states of matter?",
+                            "id": "bc759f1f-f768-491e-9777-d01d6e840b37",
+                            "answers": [
+                                {
+                                    "text": "solid, liquid, and gas",
+                                    "answer_start": 55
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Gold is a dense, soft, malleable metal with a distinctive bright yellow color and chemical symbol Au.",
+                    "qas": [
+                        {
+                            "question": "What is the chemical symbol for gold?",
+                            "id": "9dc33f8c-ffcc-493e-9632-ab807dd79b4f",
+                            "answers": [
+                                {
+                                    "text": "Au",
+                                    "answer_start": 98
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Statue of Liberty was a gift from the people of France to the United States, dedicated in 1886.",
+                    "qas": [
+                        {
+                            "question": "Who gifted the Statue of Liberty to the United States?",
+                            "id": "ab72b2ed-4a59-4810-86ab-26ae99474849",
+                            "answers": [
+                                {
+                                    "text": "the people of France",
+                                    "answer_start": 38
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Mercury is the closest planet to the Sun and has no natural satellites.",
+                    "qas": [
+                        {
+                            "question": "Which planet is closest to the Sun?",
+                            "id": "140b1f09-7c9b-4e09-acd5-8cd0d01a2093",
+                            "answers": [
+                                {
+                                    "text": "Mercury",
                                     "answer_start": 0
                                 }
                             ],
@@ -950,14 +635,35 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "The championship trophy was won by the local team.",
+                    "context": "The basic structural and functional unit of all known living organisms is the cell.",
                     "qas": [
                         {
-                            "question": "Rewrite this sentence using the active voice.",
-                            "id": "ef8bcda4-10ff-4bd2-a831-2cbfa9167d46",
+                            "question": "What is the basic unit of all living organisms?",
+                            "id": "856f8caa-7c26-4f33-93c8-c96a2a8c9a89",
                             "answers": [
                                 {
-                                    "text": "The local team won the championship trophy.",
+                                    "text": "the cell",
+                                    "answer_start": 74
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Rosetta Stone allowed modern historians to decipher Egyptian hieroglyphs.",
+                    "qas": [
+                        {
+                            "question": "What artifact helped historians read Egyptian hieroglyphs?",
+                            "id": "683ea816-5e74-4c23-849f-d0bb7fe2ebcf",
+                            "answers": [
+                                {
+                                    "text": "The Rosetta Stone",
                                     "answer_start": 0
                                 }
                             ],
@@ -971,14 +677,119 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Mars, Jupiter, Venus, Moon",
+                    "context": "Sound waves travel faster through solids than through liquids or gases due to molecular density.",
                     "qas": [
                         {
-                            "question": "Identify the item that doesn't fit the category.",
-                            "id": "a4bcda10-df20-4ff1-ba2d-3cbfa061ea47",
+                            "question": "Why does sound travel faster through solids?",
+                            "id": "cf3b3b6c-70c0-4e7b-b2ac-691b8f8160e9",
                             "answers": [
                                 {
-                                    "text": "Moon (It is a natural satellite, while the others are planets)",
+                                    "text": "due to molecular density",
+                                    "answer_start": 71
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The United Nations was established on October 24, 1945, following the conclusion of World War II.",
+                    "qas": [
+                        {
+                            "question": "When was the United Nations established?",
+                            "id": "d45ee3c6-ac67-4a19-a308-461cd8e193bc",
+                            "answers": [
+                                {
+                                    "text": "October 24, 1945",
+                                    "answer_start": 38
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The main component of natural gas is methane, a chemical compound with the formula CH4.",
+                    "qas": [
+                        {
+                            "question": "What is the primary component of natural gas?",
+                            "id": "2ab309ca-1067-4816-9f38-9f3f7f65e622",
+                            "answers": [
+                                {
+                                    "text": "methane",
+                                    "answer_start": 37
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The human skeleton consists of 206 distinct bones in an adult individual.",
+                    "qas": [
+                        {
+                            "question": "How many bones are in an adult human skeleton?",
+                            "id": "d5df8b6c-d04b-4472-b172-65d7d1165f07",
+                            "answers": [
+                                {
+                                    "text": "206 distinct bones",
+                                    "answer_start": 31
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "The Panama Canal connects the Atlantic Ocean and the Pacific Ocean, significantly shortening maritime transit times.",
+                    "qas": [
+                        {
+                            "question": "Which two oceans are connected by the Panama Canal?",
+                            "id": "591ab0b0-2365-4051-97a7-a6d2d3e66bd1",
+                            "answers": [
+                                {
+                                    "text": "Atlantic Ocean and the Pacific Ocean",
+                                    "answer_start": 30
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Thomas Edison is credited with inventing the first commercially practical incandescent light bulb in 1879.",
+                    "qas": [
+                        {
+                            "question": "Who invented the practical incandescent light bulb?",
+                            "id": "bc7c16fc-2b22-4488-97db-910e014428e1",
+                            "answers": [
+                                {
+                                    "text": "Thomas Edison",
                                     "answer_start": 0
                                 }
                             ],
@@ -992,15 +803,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the primary function of the large intestine?",
+                    "context": "The Great Barrier Reef is the world's largest coral reef system, located in the Coral Sea off the coast of Australia.",
                     "qas": [
                         {
-                            "question": "What is the primary function of the large intestine?",
-                            "id": "f8bcda01-cd30-4ff1-ba2d-2cbfa861ea48",
+                            "question": "Where is the Great Barrier Reef located?",
+                            "id": "65ddef56-97f9-4b41-80ba-183c9b209a6f",
                             "answers": [
                                 {
-                                    "text": "The primary function is the absorption of water and salts from material that has not been digested as food.",
-                                    "answer_start": 0
+                                    "text": "in the Coral Sea off the coast of Australia",
+                                    "answer_start": 73
                                 }
                             ],
                             "is_impossible": false
@@ -1013,15 +824,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What CSS property is used to change the background color of an element?",
+                    "context": "The primary pigment responsible for absorbing light during photosynthesis in plants is chlorophyll.",
                     "qas": [
                         {
-                            "question": "What CSS property is used to change the background color of an element?",
-                            "id": "78bacd01-df10-4ff2-a832-3cbfa016da49",
+                            "question": "What pigment absorbs light in plants during photosynthesis?",
+                            "id": "9e4352f5-e70d-46c4-a097-e80fac147fa2",
                             "answers": [
                                 {
-                                    "text": "background-color",
-                                    "answer_start": 0
+                                    "text": "chlorophyll",
+                                    "answer_start": 87
                                 }
                             ],
                             "is_impossible": false
@@ -1034,15 +845,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the capital city of Canada?",
+                    "context": "The Roman Empire collapsed in 476 AD when the last Western emperor was deposed.",
                     "qas": [
                         {
-                            "question": "What is the capital city of Canada?",
-                            "id": "cdba4012-df20-4ff1-b83c-2cbfa016da50",
+                            "question": "In what year did the Western Roman Empire collapse?",
+                            "id": "0978b059-aea5-4fbc-9804-8780055006b7",
                             "answers": [
                                 {
-                                    "text": "Ottawa is the capital city of Canada.",
-                                    "answer_start": 0
+                                    "text": "476 AD",
+                                    "answer_start": 30
                                 }
                             ],
                             "is_impossible": false
@@ -1055,15 +866,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Name the planet closest to the Sun.",
+                    "context": "The main language spoken in Brazil is Portuguese, due to historical colonization.",
                     "qas": [
                         {
-                            "question": "Name the planet closest to the Sun.",
-                            "id": "9facbd10-da20-4ff1-ba2d-3cbfa016da51",
+                            "question": "What is the primary language spoken in Brazil?",
+                            "id": "191860d9-ac93-484e-b16b-3f9ab3ce5889",
                             "answers": [
                                 {
-                                    "text": "Mercury is the planet closest to the Sun.",
-                                    "answer_start": 0
+                                    "text": "Portuguese",
+                                    "answer_start": 38
                                 }
                             ],
                             "is_impossible": false
@@ -1076,15 +887,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Solve for y: 3y - 7 = 14",
+                    "context": "Diamonds are an allotrope of carbon where the atoms are arranged in a strong crystal structure.",
                     "qas": [
                         {
-                            "question": "Solve for y: 3y - 7 = 14",
-                            "id": "41ba8cd4-da20-4ff1-ba3d-2cbfa016da52",
+                            "question": "What chemical element forms the structure of a diamond?",
+                            "id": "6edb5b35-acb7-45cc-a31f-d7aee77e86df",
                             "answers": [
                                 {
-                                    "text": "y = 7",
-                                    "answer_start": 0
+                                    "text": "carbon",
+                                    "answer_start": 29
                                 }
                             ],
                             "is_impossible": false
@@ -1097,15 +908,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Provide a synonym for the word 'difficult'.",
+                    "context": "The first successful airplane flight was executed by the Wright brothers in Kitty Hawk, North Carolina, in 1903.",
                     "qas": [
                         {
-                            "question": "Provide a synonym for the word 'difficult'.",
-                            "id": "89bacd10-ff20-4cd1-ba2d-2cbfa861da53",
+                            "question": "Who achieved the first successful airplane flight?",
+                            "id": "998bb346-30ab-4481-8416-526a4e86c05c",
                             "answers": [
                                 {
-                                    "text": "Challenging",
-                                    "answer_start": 0
+                                    "text": "the Wright brothers",
+                                    "answer_start": 53
                                 }
                             ],
                             "is_impossible": false
@@ -1118,15 +929,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is a prime number?",
+                    "context": "The largest mammal on Earth is the blue whale, which can reach lengths of over 30 meters.",
                     "qas": [
                         {
-                            "question": "What is a prime number?",
-                            "id": "a8fbcda2-01ff-4dd1-b7bc-3cbfa061da54",
+                            "question": "What is the largest mammal currently living on Earth?",
+                            "id": "85a9beeb-3977-4905-b0f3-39c1e6f45978",
                             "answers": [
                                 {
-                                    "text": "A prime number is a whole number greater than 1 whose only divisors are 1 and itself.",
-                                    "answer_start": 0
+                                    "text": "the blue whale",
+                                    "answer_start": 31
                                 }
                             ],
                             "is_impossible": false
@@ -1139,15 +950,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Translate 'Thank you very much' into French.",
+                    "context": "The Milky Way is the barred spiral galaxy that contains our Solar System.",
                     "qas": [
                         {
-                            "question": "Translate 'Thank you very much' into French.",
-                            "id": "4bcf0da4-1bfd-4df2-8bc4-9cbdca017d55",
+                            "question": "What type of galaxy is the Milky Way?",
+                            "id": "7567f705-d35e-4f2d-9a78-6cb8b4be634f",
                             "answers": [
                                 {
-                                    "text": "Merci beaucoup.",
-                                    "answer_start": 0
+                                    "text": "barred spiral galaxy",
+                                    "answer_start": 21
                                 }
                             ],
                             "is_impossible": false
@@ -1160,15 +971,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "The service was okay, but the food was fantastic.",
+                    "context": "The global internet runs primarily on the Transmission Control Protocol and Internet Protocol, known as TCP/IP.",
                     "qas": [
                         {
-                            "question": "Classify the sentiment of the text.",
-                            "id": "78bacda2-cd01-4ff2-ab22-3cbfa916da56",
+                            "question": "What protocol suite underpins the global internet?",
+                            "id": "262808cd-3b6d-4353-ac97-851ebd987c89",
                             "answers": [
                                 {
-                                    "text": "Positive (due to the emphatic praise of the food).",
-                                    "answer_start": 0
+                                    "text": "TCP/IP",
+                                    "answer_start": 104
                                 }
                             ],
                             "is_impossible": false
@@ -1181,15 +992,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write a Python code block to calculate a factorial using recursion.",
+                    "context": "Insulin is a vital hormone produced by the pancreas to regulate blood glucose levels.",
                     "qas": [
                         {
-                            "question": "Write a Python code block to calculate a factorial using recursion.",
-                            "id": "9fabcd22-da40-41ff-a8c4-3cbfa216da57",
+                            "question": "Which organ produces the hormone insulin?",
+                            "id": "31561a78-1429-41ab-b8ab-30928e4893e1",
                             "answers": [
                                 {
-                                    "text": "def factorial(n):\n    return 1 if n <= 1 else n * factorial(n - 1)",
-                                    "answer_start": 0
+                                    "text": "the pancreas",
+                                    "answer_start": 39
                                 }
                             ],
                             "is_impossible": false
@@ -1202,15 +1013,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Who discovered penicillin?",
+                    "context": "The Arctic Circle marks the northernmost of the five major circles of latitude on Earth maps.",
                     "qas": [
                         {
-                            "question": "Who discovered penicillin?",
-                            "id": "a4bcda02-01ff-4ff1-a843-cda91eb0da58",
+                            "question": "What does the Arctic Circle represent?",
+                            "id": "884b8297-e5f7-4df9-8046-64d13bf7f1ae",
                             "answers": [
                                 {
-                                    "text": "Alexander Fleming discovered penicillin in 1928.",
-                                    "answer_start": 0
+                                    "text": "the northernmost of the five major circles of latitude",
+                                    "answer_start": 24
                                 }
                             ],
                             "is_impossible": false
@@ -1223,15 +1034,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the capital city of Brazil?",
+                    "context": "The concept of gravity was mathematically formulated by Sir Isaac Newton in his work Principia, published in 1687.",
                     "qas": [
                         {
-                            "question": "What is the capital city of Brazil?",
-                            "id": "18facd3b-da10-4bf1-a392-cbfa016e0959",
+                            "question": "Who formulated the mathematical law of gravity?",
+                            "id": "8fe5baf7-368f-4d28-baf2-8a16c04665f4",
                             "answers": [
                                 {
-                                    "text": "The capital city of Brazil is Brasília.",
-                                    "answer_start": 0
+                                    "text": "Sir Isaac Newton",
+                                    "answer_start": 56
                                 }
                             ],
                             "is_impossible": false
@@ -1244,15 +1055,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Define the word 'biodegradable'.",
+                    "context": "Updated Report: The Eiffel Tower is located in Paris, France and was completed in 1889.",
                     "qas": [
                         {
-                            "question": "Define the word 'biodegradable'.",
-                            "id": "78bda4c2-cd01-4ff1-a83d-3bcda819da60",
+                            "question": "According to the updated text, where is the eiffel tower located and when was it completed?",
+                            "id": "f5caa3b1-9f48-40cb-b13a-f76c9b18cee2",
                             "answers": [
                                 {
-                                    "text": "Biodegradable refers to a substance capable of being decomposed by bacteria or other living organisms.",
-                                    "answer_start": 0
+                                    "text": "Paris, France and was completed in 1889.",
+                                    "answer_start": 47
                                 }
                             ],
                             "is_impossible": false
@@ -1265,15 +1076,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the largest mammal in the world?",
+                    "context": "Updated Report: Photosynthesis is the process used by plants to convert light energy into chemical energy.",
                     "qas": [
                         {
-                            "question": "What is the largest mammal in the world?",
-                            "id": "9facbd13-cd10-4ff2-ba2d-2cbfa8619261",
+                            "question": "According to the updated text, what process do plants use to turn light energy into chemical energy?",
+                            "id": "cea00cf0-e8b3-4619-8df3-6f52da426362",
                             "answers": [
                                 {
-                                    "text": "The blue whale is the largest mammal in the world.",
-                                    "answer_start": 0
+                                    "text": "Photosynthesis",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1286,15 +1097,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Read The Fine Manual",
+                    "context": "Updated Report: The human heart has four chambers: the right atrium, the left atrium, the right ventricle, and the left ventricle.",
                     "qas": [
                         {
-                            "question": "Create an acronym for the given phrase.",
-                            "id": "ba7fcda4-01ff-4dd2-ba2d-cbfa09e74162",
+                            "question": "According to the updated text, how many chambers does the human heart have?",
+                            "id": "8a8a9f2f-47d9-4633-8f28-81236068d480",
                             "answers": [
                                 {
-                                    "text": "RTFM",
-                                    "answer_start": 0
+                                    "text": "four chambers",
+                                    "answer_start": 36
                                 }
                             ],
                             "is_impossible": false
@@ -1307,15 +1118,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "She wore a beautiful blue dress.",
+                    "context": "Updated Report: Water boils at 100 degrees Celsius or 212 degrees Fahrenheit under standard atmospheric pressure.",
                     "qas": [
                         {
-                            "question": "Identify the adjectives in the sentence.",
-                            "id": "fa8bc01e-da40-4ff2-a39c-bc0ea716da63",
+                            "question": "According to the updated text, what is the boiling point of water in celsius?",
+                            "id": "a0c9f562-f9bb-4912-ab20-5c877236205b",
                             "answers": [
                                 {
-                                    "text": "beautiful, blue",
-                                    "answer_start": 0
+                                    "text": "100 degrees Celsius",
+                                    "answer_start": 31
                                 }
                             ],
                             "is_impossible": false
@@ -1328,15 +1139,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the mathematical formula for the area of a rectangle?",
+                    "context": "Updated Report: The first digital programmable computer, ENIAC, was completed in 1945.",
                     "qas": [
                         {
-                            "question": "What is the mathematical formula for the area of a rectangle?",
-                            "id": "31facbd5-01ff-4ff1-a83d-2cbfa916ea64",
+                            "question": "According to the updated text, in what year was the eniac computer completed?",
+                            "id": "f00eefad-5b66-4514-a2a1-2d9ef215b3b8",
                             "answers": [
                                 {
-                                    "text": "Area = length * width",
-                                    "answer_start": 0
+                                    "text": "1945",
+                                    "answer_start": 81
                                 }
                             ],
                             "is_impossible": false
@@ -1349,15 +1160,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What does RAM stand for in computer hardware systems?",
+                    "context": "Updated Report: Jupiter is the largest planet in our Solar System, primarily composed of hydrogen and helium.",
                     "qas": [
                         {
-                            "question": "What does RAM stand for in computer hardware systems?",
-                            "id": "ef8bcda3-01df-4bf1-a394-1cbfa0167d65",
+                            "question": "According to the updated text, which planet is the largest in our solar system?",
+                            "id": "3d78dfed-9eca-4d5c-8fda-ce3e63df519f",
                             "answers": [
                                 {
-                                    "text": "RAM stands for Random Access Memory.",
-                                    "answer_start": 0
+                                    "text": "Jupiter",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1370,15 +1181,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Name 3 distinct countries located in Africa.",
+                    "context": "Updated Report: The Magna Carta was signed by King John in June 1215 at Runnymede.",
                     "qas": [
                         {
-                            "question": "Name 3 distinct countries located in Africa.",
-                            "id": "a4bcda32-01ff-42bd-a832-2cbfa016e266",
+                            "question": "According to the updated text, who signed the magna carta and when?",
+                            "id": "08e34068-a6ae-4672-965a-d21e19b93c70",
                             "answers": [
                                 {
-                                    "text": "Nigeria, Kenya, and Egypt.",
-                                    "answer_start": 0
+                                    "text": "King John in June 1215",
+                                    "answer_start": 46
                                 }
                             ],
                             "is_impossible": false
@@ -1391,15 +1202,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Convert 100 meters to centimeters.",
+                    "context": "Updated Report: DNA stands for deoxyribonucleic acid, which carries genetic instructions for living organisms.",
                     "qas": [
                         {
-                            "question": "Convert 100 meters to centimeters.",
-                            "id": "78bac10e-cd40-4ff2-ba2d-3cbfa061ea67",
+                            "question": "According to the updated text, what does the abbreviation dna stand for?",
+                            "id": "12acde77-55ff-4662-bbc0-df200451ad2b",
                             "answers": [
                                 {
-                                    "text": "10,000 centimeters.",
-                                    "answer_start": 0
+                                    "text": "deoxyribonucleic acid",
+                                    "answer_start": 31
                                 }
                             ],
                             "is_impossible": false
@@ -1412,15 +1223,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Me and him went to the park.",
+                    "context": "Updated Report: The Amazon Rainforest is located in South America and produces roughly 20 percent of the world's oxygen.",
                     "qas": [
                         {
-                            "question": "Fix the grammar error in the provided text.",
-                            "id": "18fbcda4-cd40-41fd-ba2d-2cbfa861da68",
+                            "question": "According to the updated text, where is the amazon rainforest located?",
+                            "id": "29b5e6fb-a544-4a5c-a5da-9ed85fac7458",
                             "answers": [
                                 {
-                                    "text": "He and I went to the park.",
-                                    "answer_start": 0
+                                    "text": "South America",
+                                    "answer_start": 52
                                 }
                             ],
                             "is_impossible": false
@@ -1433,15 +1244,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the primary fruit ingredient used in traditional guacamole?",
+                    "context": "Updated Report: Mount Everest is the highest mountain above sea level, located in the Himalayas on the border of Nepal and China.",
                     "qas": [
                         {
-                            "question": "What is the primary fruit ingredient used in traditional guacamole?",
-                            "id": "bcda10fd-cd20-4ff2-a83d-3cbfa016ea69",
+                            "question": "According to the updated text, where is mount everest located?",
+                            "id": "21adadaa-74f1-431c-8ba8-de747ee41db5",
                             "answers": [
                                 {
-                                    "text": "Avocado",
-                                    "answer_start": 0
+                                    "text": "in the Himalayas on the border of Nepal and China",
+                                    "answer_start": 79
                                 }
                             ],
                             "is_impossible": false
@@ -1454,15 +1265,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write an SQL query to delete a user record where id equals 5.",
+                    "context": "Updated Report: The Nile River is traditionally considered the longest river in the world, stretching 6,650 kilometers.",
                     "qas": [
                         {
-                            "question": "Write an SQL query to delete a user record where id equals 5.",
-                            "id": "ef8bcda5-10ff-4bd1-a831-2cbfa9167d70",
+                            "question": "According to the updated text, what is the length of the nile river?",
+                            "id": "dbfd90d9-7c41-4fe6-b1e6-384112380a02",
                             "answers": [
                                 {
-                                    "text": "DELETE FROM users WHERE id = 5;",
-                                    "answer_start": 0
+                                    "text": "6,650 kilometers",
+                                    "answer_start": 102
                                 }
                             ],
                             "is_impossible": false
@@ -1475,15 +1286,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Who was the first President of the United States?",
+                    "context": "Updated Report: Light travels at an approximate speed of 299,792 kilometers per second in a vacuum.",
                     "qas": [
                         {
-                            "question": "Who was the first President of the United States?",
-                            "id": "a4bcda11-df20-4ff2-ba2d-3cbfa061ea71",
+                            "question": "According to the updated text, what is the speed of light in a vacuum?",
+                            "id": "36fdfe90-f4bb-4c6c-9ed5-e3d672712911",
                             "answers": [
                                 {
-                                    "text": "George Washington was the first President of the United States.",
-                                    "answer_start": 0
+                                    "text": "299,792 kilometers per second",
+                                    "answer_start": 57
                                 }
                             ],
                             "is_impossible": false
@@ -1496,15 +1307,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Provide a single word synonym for 'innovative'.",
+                    "context": "Updated Report: The Pacific Ocean is the largest and deepest of Earth's oceanic divisions.",
                     "qas": [
                         {
-                            "question": "Provide a single word synonym for 'innovative'.",
-                            "id": "f8bcda02-cd30-4ff2-ba2d-2cbfa861ea72",
+                            "question": "According to the updated text, what is the largest and deepest ocean on earth?",
+                            "id": "85838981-3dda-44a2-bb0e-58cf04fe79bf",
                             "answers": [
                                 {
-                                    "text": "Creative",
-                                    "answer_start": 0
+                                    "text": "The Pacific Ocean",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1517,15 +1328,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is considered the hardest natural mineral substance on Earth?",
+                    "context": "Updated Report: William Shakespeare wrote the famous tragedy Hamlet around the year 1600.",
                     "qas": [
                         {
-                            "question": "What is considered the hardest natural mineral substance on Earth?",
-                            "id": "78bacd02-df10-4ff1-a832-3cbfa016da73",
+                            "question": "According to the updated text, who wrote the tragedy hamlet?",
+                            "id": "9c048011-b711-4fb7-b7c5-c764cac6e3c0",
                             "answers": [
                                 {
-                                    "text": "Diamond is the hardest natural substance.",
-                                    "answer_start": 0
+                                    "text": "William Shakespeare",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1538,15 +1349,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write a line of Python code to merge two dictionary instances called dict1 and dict2.",
+                    "context": "Updated Report: The Sahara is the largest hot desert in the world, covering much of Northern Africa.",
                     "qas": [
                         {
-                            "question": "Write a line of Python code to merge two dictionary instances called dict1 and dict2.",
-                            "id": "cdba4013-df20-4ff2-b83c-2cbfa016da74",
+                            "question": "According to the updated text, what is the largest hot desert in the world?",
+                            "id": "32774743-b9c0-4a02-b7b8-55e448d46456",
                             "answers": [
                                 {
-                                    "text": "merged_dict = {**dict1, **dict2}",
-                                    "answer_start": 0
+                                    "text": "The Sahara",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1559,15 +1370,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Provide a standard professional email opening line text string.",
+                    "context": "Updated Report: Penicillin, the world's first effective antibiotic, was discovered by Alexander Fleming in 1928.",
                     "qas": [
                         {
-                            "question": "Provide a standard professional email opening line text string.",
-                            "id": "9facbd11-da20-4ff2-ba2d-3cbfa016da75",
+                            "question": "According to the updated text, who discovered penicillin and when?",
+                            "id": "2e9ee050-886b-469a-a19a-5149d6beaff7",
                             "answers": [
                                 {
-                                    "text": "I hope this email finds you well.",
-                                    "answer_start": 0
+                                    "text": "Alexander Fleming in 1928",
+                                    "answer_start": 86
                                 }
                             ],
                             "is_impossible": false
@@ -1580,15 +1391,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the capital city of Egypt?",
+                    "context": "Updated Report: The Great Wall of China was constructed across historical northern borders to protect against nomadic groups.",
                     "qas": [
                         {
-                            "question": "What is the capital city of Egypt?",
-                            "id": "41ba8cd5-da20-4ff2-ba3d-2cbfa016da76",
+                            "question": "According to the updated text, why was the great wall of china built?",
+                            "id": "f35619f1-3fff-41d9-9fa6-f0f9d8a2ba63",
                             "answers": [
                                 {
-                                    "text": "Cairo is the capital city of Egypt.",
-                                    "answer_start": 0
+                                    "text": "to protect against nomadic groups",
+                                    "answer_start": 91
                                 }
                             ],
                             "is_impossible": false
@@ -1601,15 +1412,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Evaluate: 12 + 4 * 2",
+                    "context": "Updated Report: The currency used in Japan is the Japanese Yen, symbolized as JPY.",
                     "qas": [
                         {
-                            "question": "Evaluate: 12 + 4 * 2",
-                            "id": "89bacd11-ff20-4cd2-ba2d-2cbfa861da77",
+                            "question": "According to the updated text, what is the official currency of japan?",
+                            "id": "36c6e092-9dff-4dc7-84c0-470ef35ed88b",
                             "answers": [
                                 {
-                                    "text": "20 (using standard order of operations).",
-                                    "answer_start": 0
+                                    "text": "Japanese Yen",
+                                    "answer_start": 50
                                 }
                             ],
                             "is_impossible": false
@@ -1622,15 +1433,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "The children played happily in the sandbox.",
+                    "context": "Updated Report: Oxygen makes up approximately 21 percent of Earth's atmosphere by volume.",
                     "qas": [
                         {
-                            "question": "Identify the grammatical subject of this sentence statement.",
-                            "id": "a8fbcda3-01ff-4dd2-b7bc-3cbfa061da78",
+                            "question": "According to the updated text, what percentage of earth's atmosphere is composed of oxygen?",
+                            "id": "8b49cd70-3860-40a2-b68a-b4bf57c1061e",
                             "answers": [
                                 {
-                                    "text": "The children",
-                                    "answer_start": 0
+                                    "text": "21 percent",
+                                    "answer_start": 46
                                 }
                             ],
                             "is_impossible": false
@@ -1643,15 +1454,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Define 'quantum computing' in one concise sentence.",
+                    "context": "Updated Report: The Declaration of Independence was formally adopted by the Continental Congress on July 4, 1776.",
                     "qas": [
                         {
-                            "question": "Define 'quantum computing' in one concise sentence.",
-                            "id": "4bcf0da5-1bfd-4df1-8bc4-9cbdca017d79",
+                            "question": "According to the updated text, when was the declaration of independence adopted?",
+                            "id": "8859137e-b517-426d-912a-1cc9eaf133f4",
                             "answers": [
                                 {
-                                    "text": "Quantum computing is a field of computing focused on developing technology based on the principles of quantum theory.",
-                                    "answer_start": 0
+                                    "text": "July 4, 1776",
+                                    "answer_start": 100
                                 }
                             ],
                             "is_impossible": false
@@ -1664,15 +1475,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Explain the greenhouse effect.",
+                    "context": "Updated Report: A leap year occurs every four years and contains 366 days instead of 365.",
                     "qas": [
                         {
-                            "question": "Explain the greenhouse effect.",
-                            "id": "78bacda3-cd01-4ff1-ab22-3cbfa916da80",
+                            "question": "According to the updated text, how many days are in a leap year?",
+                            "id": "6a049e58-3660-4303-8917-88610e3e2ca5",
                             "answers": [
                                 {
-                                    "text": "The greenhouse effect is the trapping of the sun's warmth in a planet's lower atmosphere due to the greater transparency of the atmosphere to visible radiation from the sun than to infrared radiation emitted from the planet's surface.",
-                                    "answer_start": 0
+                                    "text": "366 days",
+                                    "answer_start": 65
                                 }
                             ],
                             "is_impossible": false
@@ -1685,15 +1496,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Iron, Rose, Eagle",
+                    "context": "Updated Report: The Mona Lisa is a half-length portrait painting by Italian artist Leonardo da Vinci.",
                     "qas": [
                         {
-                            "question": "Classify into Mineral, Plant, or Animal labels respectively.",
-                            "id": "9fabcd23-da40-41ff-a8c4-3cbfa216da81",
+                            "question": "According to the updated text, who painted the mona lisa?",
+                            "id": "21c77552-bcef-40e4-be55-ab2d3d8cfa44",
                             "answers": [
                                 {
-                                    "text": "Iron: Mineral, Rose: Plant, Eagle: Animal.",
-                                    "answer_start": 0
+                                    "text": "Leonardo da Vinci",
+                                    "answer_start": 83
                                 }
                             ],
                             "is_impossible": false
@@ -1706,15 +1517,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the standard HTML tag used to instantiate an ordered list block structure?",
+                    "context": "Updated Report: The capital city of Australia is Canberra, which was selected as a compromise between Sydney and Melbourne.",
                     "qas": [
                         {
-                            "question": "What is the standard HTML tag used to instantiate an ordered list block structure?",
-                            "id": "a4bcda03-01ff-4ff2-a843-cda91eb0da82",
+                            "question": "According to the updated text, what is the capital city of australia?",
+                            "id": "a13b3669-c298-4524-a5b7-86043d201a36",
                             "answers": [
                                 {
-                                    "text": "The <ol> tag.",
-                                    "answer_start": 0
+                                    "text": "Canberra",
+                                    "answer_start": 49
                                 }
                             ],
                             "is_impossible": false
@@ -1727,15 +1538,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the capital city of India?",
+                    "context": "Updated Report: Carbon dioxide is absorbed by plants during photosynthesis and released during respiration.",
                     "qas": [
                         {
-                            "question": "What is the capital city of India?",
-                            "id": "18facd3c-da10-4bf2-a392-cbfa016e0983",
+                            "question": "According to the updated text, what gas do plants absorb during photosynthesis?",
+                            "id": "f15a5ca8-5828-44a0-8843-5527161969aa",
                             "answers": [
                                 {
-                                    "text": "New Delhi is the capital city of India.",
-                                    "answer_start": 0
+                                    "text": "Carbon dioxide",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1748,15 +1559,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Name the four inner planets of our solar system configuration matrix.",
+                    "context": "Updated Report: The periodic table arranges chemical elements by their atomic number and electron configurations.",
                     "qas": [
                         {
-                            "question": "Name the four inner planets of our solar system configuration matrix.",
-                            "id": "78bda4c3-cd01-4ff2-a83d-3bcda819da84",
+                            "question": "According to the updated text, how are chemical elements arranged on the periodic table?",
+                            "id": "b6583389-c202-49b8-b2c9-3be62b97dc89",
                             "answers": [
                                 {
-                                    "text": "Mercury, Venus, Earth, and Mars.",
-                                    "answer_start": 0
+                                    "text": "by their atomic number and electron configurations",
+                                    "answer_start": 62
                                 }
                             ],
                             "is_impossible": false
@@ -1769,15 +1580,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "[10, 20, 30, 40]",
+                    "context": "Updated Report: The Titanic sank in the North Atlantic Ocean on April 15, 1912, after colliding with an iceberg.",
                     "qas": [
                         {
-                            "question": "Find the mathematical average mean calculation score.",
-                            "id": "9facbd14-cd10-4ff1-ba2d-2cbfa8619285",
+                            "question": "According to the updated text, on what date did the titanic sink?",
+                            "id": "df13f199-f943-4fef-a624-49f3fcaceaa8",
                             "answers": [
                                 {
-                                    "text": "25",
-                                    "answer_start": 0
+                                    "text": "April 15, 1912",
+                                    "answer_start": 64
                                 }
                             ],
                             "is_impossible": false
@@ -1790,15 +1601,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Who developed the physics-based special theory of relativity framework?",
+                    "context": "Updated Report: The three states of matter commonly found on Earth are solid, liquid, and gas.",
                     "qas": [
                         {
-                            "question": "Who developed the physics-based special theory of relativity framework?",
-                            "id": "ba7fcda5-01ff-4dd1-ba2d-cbfa09e74186",
+                            "question": "According to the updated text, what are the three common states of matter?",
+                            "id": "e8d42a6d-b3e4-4bbe-b813-1fa6a31d9d17",
                             "answers": [
                                 {
-                                    "text": "Albert Einstein developed it.",
-                                    "answer_start": 0
+                                    "text": "solid, liquid, and gas",
+                                    "answer_start": 71
                                 }
                             ],
                             "is_impossible": false
@@ -1811,15 +1622,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the exact common molecular chemical structural formula for liquid pure water?",
+                    "context": "Updated Report: Gold is a dense, soft, malleable metal with a distinctive bright yellow color and chemical symbol Au.",
                     "qas": [
                         {
-                            "question": "What is the exact common molecular chemical structural formula for liquid pure water?",
-                            "id": "fa8bc01f-da40-4ff1-a39c-bc0ea716da87",
+                            "question": "According to the updated text, what is the chemical symbol for gold?",
+                            "id": "5229e0e2-42ba-46b9-87bb-f144496292a8",
                             "answers": [
                                 {
-                                    "text": "H2O",
-                                    "answer_start": 0
+                                    "text": "Au",
+                                    "answer_start": 114
                                 }
                             ],
                             "is_impossible": false
@@ -1832,15 +1643,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write a short Python list comprehension line syntax pattern to extract and filter only odd numerical values.",
+                    "context": "Updated Report: The Statue of Liberty was a gift from the people of France to the United States, dedicated in 1886.",
                     "qas": [
                         {
-                            "question": "Write a short Python list comprehension line syntax pattern to extract and filter only odd numerical values.",
-                            "id": "31facbd6-01ff-4ff1-a83d-2cbfa916ea88",
+                            "question": "According to the updated text, who gifted the statue of liberty to the united states?",
+                            "id": "ed9f93dc-6289-4188-ac0b-16fe6733a418",
                             "answers": [
                                 {
-                                    "text": "[x for x in lst if x % 2 != 0]",
-                                    "answer_start": 0
+                                    "text": "the people of France",
+                                    "answer_start": 54
                                 }
                             ],
                             "is_impossible": false
@@ -1853,15 +1664,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Translate 'Goodbye' directly into the German language statement output.",
+                    "context": "Updated Report: Mercury is the closest planet to the Sun and has no natural satellites.",
                     "qas": [
                         {
-                            "question": "Translate 'Goodbye' directly into the German language statement output.",
-                            "id": "ef8bcda4-01df-4bf1-a394-1cbfa0167d89",
+                            "question": "According to the updated text, which planet is closest to the sun?",
+                            "id": "7550785c-4a76-492d-97e4-d30a6834e43a",
                             "answers": [
                                 {
-                                    "text": "Auf Wiedersehen.",
-                                    "answer_start": 0
+                                    "text": "Mercury",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1874,15 +1685,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "She runs a marathon.",
+                    "context": "Updated Report: The basic structural and functional unit of all known living organisms is the cell.",
                     "qas": [
                         {
-                            "question": "Rewrite the current statement using traditional past tense structural forms.",
-                            "id": "a4bcda33-01ff-42bd-a832-2cbfa016e290",
+                            "question": "According to the updated text, what is the basic unit of all living organisms?",
+                            "id": "2ae7688d-6254-4e7c-beb0-7220cf31f59f",
                             "answers": [
                                 {
-                                    "text": "She ran a marathon.",
-                                    "answer_start": 0
+                                    "text": "the cell",
+                                    "answer_start": 90
                                 }
                             ],
                             "is_impossible": false
@@ -1895,15 +1706,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the official currency denomination code or token for the sovereign nation of Japan?",
+                    "context": "Updated Report: The Rosetta Stone allowed modern historians to decipher Egyptian hieroglyphs.",
                     "qas": [
                         {
-                            "question": "What is the official currency denomination code or token for the sovereign nation of Japan?",
-                            "id": "78bac10f-cd40-4ff1-ba2d-3cbfa061ea91",
+                            "question": "According to the updated text, what artifact helped historians read egyptian hieroglyphs?",
+                            "id": "b9e83877-16db-4186-8d58-f16bbe150d25",
                             "answers": [
                                 {
-                                    "text": "The Japanese Yen (¥).",
-                                    "answer_start": 0
+                                    "text": "The Rosetta Stone",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -1916,15 +1727,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the medical anatomy label name for the specific bone located in the human thigh region?",
+                    "context": "Updated Report: Sound waves travel faster through solids than through liquids or gases due to molecular density.",
                     "qas": [
                         {
-                            "question": "What is the medical anatomy label name for the specific bone located in the human thigh region?",
-                            "id": "18fbcda5-cd40-41fd-ba2d-2cbfa861da92",
+                            "question": "According to the updated text, why does sound travel faster through solids?",
+                            "id": "3ad2b52a-bce6-41aa-b50e-bc59dee64489",
                             "answers": [
                                 {
-                                    "text": "Femur",
-                                    "answer_start": 0
+                                    "text": "due to molecular density",
+                                    "answer_start": 87
                                 }
                             ],
                             "is_impossible": false
@@ -1937,15 +1748,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Provide a brief literary explanation definition string of a metaphor.",
+                    "context": "Updated Report: The United Nations was established on October 24, 1945, following the conclusion of World War II.",
                     "qas": [
                         {
-                            "question": "Provide a brief literary explanation definition string of a metaphor.",
-                            "id": "bcda10fd-cd20-4ff1-a83d-3cbfa016ea93",
+                            "question": "According to the updated text, when was the united nations established?",
+                            "id": "d3963a3d-c525-4918-a44c-eba55ddeeb3a",
                             "answers": [
                                 {
-                                    "text": "A metaphor is a figure of speech that directly compares one thing to another for rhetorical effect without using 'like' or 'as'.",
-                                    "answer_start": 0
+                                    "text": "October 24, 1945",
+                                    "answer_start": 54
                                 }
                             ],
                             "is_impossible": false
@@ -1958,15 +1769,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Write a snippet of client-side JavaScript execution logic to fetch and select an element using its literal structural ID marker identifier string.",
+                    "context": "Updated Report: The main component of natural gas is methane, a chemical compound with the formula CH4.",
                     "qas": [
                         {
-                            "question": "Write a snippet of client-side JavaScript execution logic to fetch and select an element using its literal structural ID marker identifier string.",
-                            "id": "ef8bcda6-10ff-4bd1-a831-2cbfa9167d94",
+                            "question": "According to the updated text, what is the primary component of natural gas?",
+                            "id": "4ca98736-a28c-484c-9fbd-e1abdde5885d",
                             "answers": [
                                 {
-                                    "text": "document.getElementById('elementID');",
-                                    "answer_start": 0
+                                    "text": "methane",
+                                    "answer_start": 53
                                 }
                             ],
                             "is_impossible": false
@@ -1979,15 +1790,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the primary capital administrative city designation of the country of South Africa?",
+                    "context": "Updated Report: The human skeleton consists of 206 distinct bones in an adult individual.",
                     "qas": [
                         {
-                            "question": "What is the primary capital administrative city designation of the country of South Africa?",
-                            "id": "a4bcda12-df20-4ff1-ba2d-3cbfa061ea95",
+                            "question": "According to the updated text, how many bones are in an adult human skeleton?",
+                            "id": "d2680f3d-46d4-45db-b5c5-e0ebc283104c",
                             "answers": [
                                 {
-                                    "text": "South Africa has three capital cities: Pretoria (administrative), Cape Town (legislative), and Bloemfontein (judicial).",
-                                    "answer_start": 0
+                                    "text": "206 distinct bones",
+                                    "answer_start": 47
                                 }
                             ],
                             "is_impossible": false
@@ -2000,15 +1811,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "List 3 primary standard meteorological classification labels for distinct visible cloud formation matrix states.",
+                    "context": "Updated Report: The Panama Canal connects the Atlantic Ocean and the Pacific Ocean, significantly shortening maritime transit times.",
                     "qas": [
                         {
-                            "question": "List 3 primary standard meteorological classification labels for distinct visible cloud formation matrix states.",
-                            "id": "f8bcda03-cd30-4ff1-ba2d-2cbfa861ea96",
+                            "question": "According to the updated text, which two oceans are connected by the panama canal?",
+                            "id": "14d6aae1-a5e7-4d11-ab92-a207ceeb84eb",
                             "answers": [
                                 {
-                                    "text": "Cumulus, Stratus, and Cirrus.",
-                                    "answer_start": 0
+                                    "text": "Atlantic Ocean and the Pacific Ocean",
+                                    "answer_start": 46
                                 }
                             ],
                             "is_impossible": false
@@ -2021,15 +1832,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Solve algebraically for the exact value of x given the linear system relation equation: x / 4 = 12",
+                    "context": "Updated Report: Thomas Edison is credited with inventing the first commercially practical incandescent light bulb in 1879.",
                     "qas": [
                         {
-                            "question": "Solve algebraically for the exact value of x given the linear system relation equation: x / 4 = 12",
-                            "id": "78bacd03-df10-4ff1-a832-3cbfa016da97",
+                            "question": "According to the updated text, who invented the practical incandescent light bulb?",
+                            "id": "906ca0cb-271a-4ce5-bcc6-dc587e349a45",
                             "answers": [
                                 {
-                                    "text": "x = 48",
-                                    "answer_start": 0
+                                    "text": "Thomas Edison",
+                                    "answer_start": 16
                                 }
                             ],
                             "is_impossible": false
@@ -2042,15 +1853,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Please feel free to contact or call me at 555-0199 anytime during operations hours.",
+                    "context": "Updated Report: The Great Barrier Reef is the world's largest coral reef system, located in the Coral Sea off the coast of Australia.",
                     "qas": [
                         {
-                            "question": "Extract the specific target text string telephone phone number from the context.",
-                            "id": "cdba4014-df20-4ff1-b83c-2cbfa016da98",
+                            "question": "According to the updated text, where is the great barrier reef located?",
+                            "id": "a3c81e65-4742-4055-9fda-cba24733fd77",
                             "answers": [
                                 {
-                                    "text": "555-0199",
-                                    "answer_start": 0
+                                    "text": "in the Coral Sea off the coast of Australia",
+                                    "answer_start": 89
                                 }
                             ],
                             "is_impossible": false
@@ -2063,15 +1874,15 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "What is the primary operational functional biological utility of chlorophyll modules within plant leaf lifeforms?",
+                    "context": "Updated Report: The primary pigment responsible for absorbing light during photosynthesis in plants is chlorophyll.",
                     "qas": [
                         {
-                            "question": "What is the primary operational functional biological utility of chlorophyll modules within plant leaf lifeforms?",
-                            "id": "9facbd12-da20-4ff1-ba2d-3cbfa016da99",
+                            "question": "According to the updated text, what pigment absorbs light in plants during photosynthesis?",
+                            "id": "a6ebee39-0c27-4c1e-b993-bc39d8f49d5b",
                             "answers": [
                                 {
-                                    "text": "Chlorophyll allows plants to absorb energy from light during the process of photosynthesis.",
-                                    "answer_start": 0
+                                    "text": "chlorophyll",
+                                    "answer_start": 103
                                 }
                             ],
                             "is_impossible": false
@@ -2084,15 +1895,204 @@
             "title": "Alpaca_Converted",
             "paragraphs": [
                 {
-                    "context": "Create a brief catchy unique tagline catchphrase string artifact for an upcoming eco-friendly reusable metal water bottle product launch initialization step routine.",
+                    "context": "Updated Report: The Roman Empire collapsed in 476 AD when the last Western emperor was deposed.",
                     "qas": [
                         {
-                            "question": "Create a brief catchy unique tagline catchphrase string artifact for an upcoming eco-friendly reusable metal water bottle product launch initialization step routine.",
-                            "id": "41ba8cd6-da20-4ff1-ba3d-2cbfa016da10",
+                            "question": "According to the updated text, in what year did the western roman empire collapse?",
+                            "id": "39cea914-b58c-4a47-80f5-6db5dc1f229d",
                             "answers": [
                                 {
-                                    "text": "Pure Hydration. Zero Waste. Protect Your Planet With Every Sip.",
-                                    "answer_start": 0
+                                    "text": "476 AD",
+                                    "answer_start": 46
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The main language spoken in Brazil is Portuguese, due to historical colonization.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what is the primary language spoken in brazil?",
+                            "id": "55e290e4-9410-4102-85a2-a1cb82b0a3a4",
+                            "answers": [
+                                {
+                                    "text": "Portuguese",
+                                    "answer_start": 54
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: Diamonds are an allotrope of carbon where the atoms are arranged in a strong crystal structure.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what chemical element forms the structure of a diamond?",
+                            "id": "d791a38b-d06d-4a5c-a421-022eaba82e1b",
+                            "answers": [
+                                {
+                                    "text": "carbon",
+                                    "answer_start": 45
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The first successful airplane flight was executed by the Wright brothers in Kitty Hawk, North Carolina, in 1903.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, who achieved the first successful airplane flight?",
+                            "id": "66e9173c-9758-4c75-a99e-064c4b304ed0",
+                            "answers": [
+                                {
+                                    "text": "the Wright brothers",
+                                    "answer_start": 69
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The largest mammal on Earth is the blue whale, which can reach lengths of over 30 meters.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what is the largest mammal currently living on earth?",
+                            "id": "f6c61ddc-577b-4579-b867-dd2bbe21d297",
+                            "answers": [
+                                {
+                                    "text": "the blue whale",
+                                    "answer_start": 47
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The Milky Way is the barred spiral galaxy that contains our Solar System.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what type of galaxy is the milky way?",
+                            "id": "d909fb87-1c19-4f48-8cad-6bf72929ec08",
+                            "answers": [
+                                {
+                                    "text": "barred spiral galaxy",
+                                    "answer_start": 37
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The global internet runs primarily on the Transmission Control Protocol and Internet Protocol, known as TCP/IP.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what protocol suite underpins the global internet?",
+                            "id": "0359e91f-7bb9-49b9-bd8a-3b014324b96f",
+                            "answers": [
+                                {
+                                    "text": "TCP/IP",
+                                    "answer_start": 120
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: Insulin is a vital hormone produced by the pancreas to regulate blood glucose levels.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, which organ produces the hormone insulin?",
+                            "id": "c474fa3e-18f5-4aa7-a066-1a7b2d96685a",
+                            "answers": [
+                                {
+                                    "text": "the pancreas",
+                                    "answer_start": 55
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The Arctic Circle marks the northernmost of the five major circles of latitude on Earth maps.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, what does the arctic circle represent?",
+                            "id": "ea8a95c1-6492-41a4-9a91-de122ff27a4f",
+                            "answers": [
+                                {
+                                    "text": "the northernmost of the five major circles of latitude",
+                                    "answer_start": 40
+                                }
+                            ],
+                            "is_impossible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Alpaca_Converted",
+            "paragraphs": [
+                {
+                    "context": "Updated Report: The concept of gravity was mathematically formulated by Sir Isaac Newton in his work Principia, published in 1687.",
+                    "qas": [
+                        {
+                            "question": "According to the updated text, who formulated the mathematical law of gravity?",
+                            "id": "36e28d6c-f863-458d-9d6e-9170657b9111",
+                            "answers": [
+                                {
+                                    "text": "Sir Isaac Newton",
+                                    "answer_start": 72
                                 }
                             ],
                             "is_impossible": false

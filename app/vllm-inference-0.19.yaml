@@ -1,0 +1,54 @@
+# Copyright (C) 2024 Intel Corporation
+# SPDX-License-Identifier: Apache-2.0
+
+services:
+  llm-inference-service:
+    image: vllm/vllm-openai-cpu:v0.19.1-x86_64
+    network_mode: "host"
+      #    ports:
+      #      - "9009"
+    cap_add:
+      - SYS_NICE
+    container_name: vllm-v0.19.1
+    volumes:
+      - "${MODEL_CACHE:-./data}:/root/.cache/huggingface/hub"
+    shm_size: 128g
+    ipc: host
+    environment:
+      no_proxy: ${no_proxy}
+        #VLLM_LOGGING_LEVEL: DEBUG
+        #VLLM_DEBUG_LOG_API_SERVER_RESPONSE: 1
+      HF_TOKEN: ${HF_TOKEN}
+      ON_CPU: 1
+      VLLM_CPU_SGL_KERNEL: 1
+      VLLM_CPU_KVCACHE_SPACE: 96
+      VLLM_CPU_OMP_THREADS_BIND: auto
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://$host_ip:6080/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+    command: >
+      meta-llama/Llama-3.3-70B-Instruct 
+      --performance-mode throughput
+      --async-scheduling
+      --gpu-memory-utilization 0.92
+      --dtype bfloat16
+      --max-model-len 8192
+      --enable-prefix-caching
+      --enable-chunked-prefill
+      --max-num-batched-tokens 65536
+      --max-num-seqs 1440
+      --tensor-parallel-size 2
+      --api-server-count 2
+      --disable-log-stat
+      --trust-remote-code
+      --host 0.0.0.0
+      --port 6080
+
+    security_opt:
+      - "seccomp=unconfined"
+
+        #networks:
+        #  default:
+        #    driver: bridge
