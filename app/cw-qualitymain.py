@@ -37,7 +37,8 @@ def main():
         sys.exit(1)
 
     run_id = sys.argv[1]
-
+    print(f"Using Run_id: {run_id}")
+    
     # --- PART A: Update __METADATA__.json ---
     now = datetime.now()
     # Reconstruct the precise timestamp for the metadata (YYYY-MM-DDTHH:MM:SS)
@@ -54,7 +55,6 @@ def main():
         
             metadata['run_id'] = run_id
             metadata['testRunTimestamp'] = test_run_timestamp
-        
             # Save updated metadata to the final destination
             with open(f"outputs/results/{run_id}_metadata.json", 'w') as f:
                 json.dump(metadata, f)
@@ -89,10 +89,14 @@ def main():
     results = []
 #    run_id = f"vllm-xeon6-q-{datetime.now().strftime('%Y-%m-%dT%H%M')}"
     
-    for item in dataset:
-        if (item['gt']=="empty"):
-            continue  #Skipping the item if ground truth is missing. 
-        
+    skip_count = 0
+
+    for item in dataset: 
+        if not item.get('gt') or not str(item['gt']).strip() or item['gt'] == "empty":
+            skip_count += 1
+            print(f"⚠️ Skipped #{skip_count} [ID: {item.get('id', 'N/A')}]: Ground truth is blank.")
+            continue
+
         print("\nSending prompt ================")
         print(item['prompt'])
         

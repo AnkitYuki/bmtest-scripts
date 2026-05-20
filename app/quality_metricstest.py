@@ -23,9 +23,19 @@ class QualityMetrics:
 
     def evaluate(self, prediction, ground_truth, context, prompt, metadata, judge_scores):
         # --- 1. Basic NLP Metrics ---
-        results_rouge = self.rouge.compute(predictions=[prediction], references=[ground_truth])
-        results_bleu = self.bleu.compute(predictions=[prediction], references=[ground_truth])
-        results_chrf = self.chrf.compute(predictions=[prediction], references=[ground_truth])
+        if not prediction or not ground_truth or not str(prediction).strip() or not str(ground_truth).strip():
+            results_rouge = {"rouge1": 0.0, "rouge2": 0.0, "rougeL": 0.0}
+            results_bleu = {"bleu": 0.0}
+            results_chrf = {"score": 0.0}
+        else:
+            try:
+                results_rouge = self.rouge.compute(predictions=[prediction], references=[ground_truth])
+                results_bleu = self.bleu.compute(predictions=[prediction], references=[ground_truth])
+                results_chrf = self.chrf.compute(predictions=[prediction], references=[ground_truth])
+            except ZeroDivisionError:
+                results_rouge = {"rouge1": 0.0, "rouge2": 0.0, "rougeL": 0.0}
+                results_bleu = {"bleu": 0.0}
+                results_chrf = {"score": 0.0}
         P, R, F1 = bert_score_fn([prediction], [ground_truth], lang="en", verbose=False)
         
         # --- 2. Token-Level Overlap (Fixes the 0.0 Token F1) ---
