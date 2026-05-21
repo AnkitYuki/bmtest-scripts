@@ -73,7 +73,9 @@ def main():
         raw_data = json.load(f)
     
     dataset = []
-    for entry in raw_data.get("data", []):
+
+#    for entry in raw_data.get("data", []):
+    for entry in raw_data.get("data", [])[:100]:
         for p in entry.get("paragraphs", []):
             for qa in p.get("qas", []):
                 full_prompt = (
