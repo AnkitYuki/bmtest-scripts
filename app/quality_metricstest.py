@@ -88,7 +88,7 @@ class QualityMetrics:
             "rouge2": results_rouge.get("rouge2", 0.0),
             "rougeL": results_rouge["rougeL"],
             "bleu": results_bleu["bleu"],
-            "chrf": results_chrf["score"] / 100.0, # Normalize to 0-1
+            "chrf": results_chrf["score"],
             "bertscore": float(F1[0]),
             "bertscore_f1": float(F1[0]),
             "bertscore_precision": float(P[0]),
@@ -106,7 +106,7 @@ class QualityMetrics:
             "distinct_1": distinct_1,
             "empty_response": 1.0 if not prediction.strip() else 0.0,
             
-            # Judge Mapping (Passing through the normalized scores)
+            # Judge Metrics
             "correctness": judge_scores.get("correctness", 0),
             "relevance": judge_scores.get("relevance", 0),
             "completeness": judge_scores.get("completeness", 0),

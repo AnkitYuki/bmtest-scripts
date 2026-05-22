@@ -29,6 +29,8 @@ STRICT_COLUMNS = [
     "judge_coherence", "judge_conciseness", "judge_instruction_following", "judge_safety",
     "judge_explanation", "judge_parse_error"
 ]
+dataset_path="datasets/alpaca_squad_format.json"   # Default dataset
+nPrompts=100   # Default number of prompts to process
 
 def main():
     if len(sys.argv) < 2:
@@ -39,6 +41,14 @@ def main():
     run_id = sys.argv[1]
     print(f"Using Run_id: {run_id}")
     
+    if len(sys.argv) > 2:
+        dataset_path = sys.argv[2]
+        print(f"Using Dataset: {dataset_path}")
+  
+    if len(sys.argv) > 3:
+        nPrompts =int(sys.argv[3])
+        print(f"Using number of prompts: {nPrompts}")
+
     # --- PART A: Update __METADATA__.json ---
     now = datetime.now()
     # Reconstruct the precise timestamp for the metadata (YYYY-MM-DDTHH:MM:SS)
@@ -68,14 +78,14 @@ def main():
     
     inf_cfg = config.get("inference_model", {})
     jdg_cfg = config.get("judge_model", {})
-    
-    with open("datasets/alpaca_squad_format.json", 'r') as f:
+
+    print(f"Loading dataset from: {dataset_path}")
+    with open(dataset_path, 'r') as f:
         raw_data = json.load(f)
     
     dataset = []
 
-#    for entry in raw_data.get("data", []):
-    for entry in raw_data.get("data", [])[:100]:
+    for entry in raw_data.get("data", [])[:nPrompts]:
         for p in entry.get("paragraphs", []):
             for qa in p.get("qas", []):
                 full_prompt = (
@@ -89,9 +99,9 @@ def main():
     quality_eval = QualityMetrics()
     judge = LLMJudge(jdg_cfg['judge_model_url'], jdg_cfg['name'])
     results = []
-#    run_id = f"vllm-xeon6-q-{datetime.now().strftime('%Y-%m-%dT%H%M')}"
     
     skip_count = 0
+    prompt_count = 0
 
     for item in dataset: 
         if not item.get('gt') or not str(item['gt']).strip() or item['gt'] == "empty":
@@ -99,6 +109,7 @@ def main():
             print(f"⚠️ Skipped #{skip_count} [ID: {item.get('id', 'N/A')}]: Ground truth is blank.")
             continue
 
+        prompt_count += 1    
         print("\nSending prompt ================")
         print(item['prompt'])
         
@@ -108,7 +119,7 @@ def main():
         print(pred)
 
         # Evaluation
-        j_scores = judge.evaluate(item["prompt"], pred, item["gt"])
+        j_scores = judge.evaluate(item["prompt"], pred, item["gt"], item["ctx"])
         meta = {"run_id": run_id, "model_name": inf_cfg['model_name']}
         eval_res = quality_eval.evaluate(pred, item["gt"], item["ctx"], item["prompt"], meta, j_scores)
         
@@ -134,12 +145,13 @@ def main():
             if k in row: row[k] = v
             if k == "bertscore": row["bertscore_f1"] = v
 
-        # Judge Mapping + Normalization (0-5 to 0-1)
+        # Judge Mapping
         for k, v in j_scores.items():
             if k == 'hallucination': continue # Excluded from strict list
             
             if isinstance(v, (int, float)) and k != 'explanation':
-                val = round(float(v) / 5.0, 2)
+#                val = round(float(v) / 5.0, 2)
+                val = float(v)
             else:
                 val = v
 
@@ -151,6 +163,8 @@ def main():
         print(row)
         results.append(row)
 
+    print(f"\n Processed #{prompt_count} prompts")
+    print(f"\n Skipped #{skip_count} prompts")
     # 1. Create Internal Dataframe for Tools
     df_internal = pd.DataFrame(results)
     # Ensure tool compatibility keys exist before running artifacts

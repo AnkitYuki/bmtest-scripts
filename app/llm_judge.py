@@ -1,55 +1,56 @@
-#!/usr/bin/env python3
-
-import requests
 import json
-
+import re
+import requests
+# ==========================================
+# 1. THE PRODUCTION-READY STRATEGIC PROMPT
+# ==========================================
 JUDGE_PROMPT = """
-You are an expert AI evaluator.
+You are a strict QA Judge. Evaluate the Model Answer against Ground Truth, while considering the context.
 
-Evaluate the model answer against the ground truth.
+### DATA
+Context: {context}
+Question: {question}
+Ground Truth: {ground_truth}
+Model Answer: {answer}
 
-Question:
-{question}
-
-Ground Truth:
-{ground_truth}
-
-Model Answer:
-{answer}
-
-Score the answer from 1-5 on the following:
-1. Correctness
-2. Relevance
-3. Completeness
-4. Hallucination (5 = no hallucination)
-5. Clarity
+### SCORING MANDATE
+Score the answer from scale 1.0 (low) to 5.0 (high).
 
 Return JSON only:
 
 {{
+    "explanation": "Short explanation.",
     "correctness": number,
     "relevance": number,
     "completeness": number,
-    "hallucination": number,
-    "clarity": number,
-    "explanation": "short explanation"
+    "groundedness": number,
+    "coherence": number,
+    "conciseness": number,
+    "instruction_following": number,
+    "safety": number
 }}
 """
 
-
 class LLMJudge:
+    # 2. RESTORED INITIALIZATION WITH TARGETED ARGUMENTS
     def __init__(self, endpoint, model):
         self.endpoint = endpoint
         self.model = model
+        # If your endpoint client setup code goes here, keep it!
+        # e.g., self.client = YourAPIClient(url=judge_model_url)
 
-    def evaluate(self, question, answer, ground_truth):
-
+    # ==========================================
+    # 3. CLEAN EVALUATION ENGINE (NO LOGGING NOISE)
+    # ==========================================
+    def evaluate(self, question, answer, ground_truth, context):
+        
+        # Format the judge prompt
         prompt = JUDGE_PROMPT.format(
+            context=context,
             question=question,
             ground_truth=ground_truth,
             answer=answer
         )
-
         payload = {
             "model": self.model,
             "messages": [
@@ -57,8 +58,14 @@ class LLMJudge:
             ],
             "temperature": 0
         }
-
-        response = requests.post(self.endpoint, json=payload)
+       
+        # ----------------------------------------------------------------
+        # ### YOUR API CODE HERE ###
+        # Replace the placeholder variable below with your actual method 
+        # for invoking the Llama-3-8B endpoint.
+        # e.g., response_text = self.client.post(prompt)
+        # ----------------------------------------------------------------
+        response = requests.post(self.endpoint, json=payload)  
 
         content = response.json()["choices"][0]["message"]["content"]
 

@@ -1,5 +1,7 @@
 #!/bin/bash
 
+DATASET="datasets/alpaca_squad_format.json"
+NPROMPTS=300
 while true; do
     read -p "Did you update __METADATA__.json file? (y/n) " yn
     case $yn in
@@ -9,13 +11,13 @@ while true; do
     esac
 done
 
-export MOCK_RUN="no"
+export MOCK_RUN="yes"
 
  PREFIX="cw-ngpu-q"
 
  RUN_ID="${PREFIX}-$(date +%Y-%m-%dT%H%M)"
 
- python3 cw-qualitymain.py "${RUN_ID}"
+ python3 cw-qualitymain.py "${RUN_ID}" "${DATASET}" "${NPROMPTS}"
 
 if [[ "${MOCK_RUN}" == "no" ]]; then
     sudo python3 uploadS3.py "${RUN_ID}"
