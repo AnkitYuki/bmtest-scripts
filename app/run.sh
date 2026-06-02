@@ -1,7 +1,7 @@
 #!/bin/bash
 
-DATASET="datasets/squad_genai_perf_100_mixed.json"
-NPROMPTS=100
+DATASET="datasets/squad_genai_perf_300_mixed.json"
+NPROMPTS=300
 while true; do
     read -p "Did you update __METADATA__.json file? (y/n) " yn
     case $yn in
