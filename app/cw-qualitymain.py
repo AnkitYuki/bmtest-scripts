@@ -68,7 +68,7 @@ def main():
             # Save updated metadata to the final destination
             with open(f"outputs/results/{run_id}_metadata.json", 'w') as f:
                 json.dump(metadata, f)
-            print(f"Updated metadata saved to: {run_id}_metadata.json")
+            print(f"Generated metadata to: {run_id}_metadata.json")
         except Exception as e:
             print(f"Error updating metadata: {e}")
     # ---
@@ -90,7 +90,7 @@ def main():
             for qa in p.get("qas", []):
                 full_prompt = (
                     "Answer the question using the provided context.\n"
-                    "Respond with ONLY the exact answer extracted from the context.\n"
+#                    "Respond with ONLY the exact answer extracted from the context.\n"
                     f"Context:\n    {p['context']}\n"
                     f"Question:\n    {qa['question']}"
                 )
@@ -115,7 +115,7 @@ def main():
         
         pred = query_model(item["prompt"], inf_cfg['base_url'], inf_cfg['model_name'], inf_cfg['api_key'])
         
-        print("Got Response ==================")
+        print("\nGot Response ==================")
         print(pred)
 
         # Evaluation
@@ -132,7 +132,10 @@ def main():
         row["prediction"] = pred
         row["ground_truth"] = item["gt"]
         row["context"] = item["ctx"]
-        
+       
+        print("\nGround truth =============")
+        print(row["ground_truth"])
+
         # Strict Values
         row.update({
             "run_id": run_id, "concurrency": 1, 
@@ -159,7 +162,7 @@ def main():
             # Compatibility Aliases for tools
             row[k] = val 
 
-        print("Combined Results ==================")
+        print("\nCombined Results ==================")
         print(row)
         results.append(row)
 
@@ -172,27 +175,28 @@ def main():
     df_internal["correctness"] = df_internal["judge_correctness"]
     df_internal["hallucination"] = 0 # Placeholder for tool
 
+    print(f"df_internal:{df_internal}")
     # 2. Create Strict Dataframe for CSV
     df_strict = df_internal[STRICT_COLUMNS]
+    print(f"The difference in between the df_internal and df_strict")
 
     csv_f = f"outputs/results/{run_id}_rundata.csv"
+    avg_f = f"outputs/results/{run_id}_averaged.csv"
     pdf_f = f"outputs/reports/{run_id}_report.pdf"
     png_f = f"outputs/reports/{run_id}_hallucination_heatmap.png"
 
-    # Save the strict 39-column CSV
-    df_strict.to_csv(csv_f, index=False)
-    print(f"\n✅ Evaluation Complete. CSV saved to: {csv_f}")
-    print(f"\n✅ Updated metadata saved to: {run_id}_metadata.json")
-    
+    # Save internal to rundata
+    df_internal.to_csv(csv_f, index=False)
+    print(f"\n✅ Generated rundata to: {csv_f}")
+
     # 3.
     print("--- Generating Visual Artifacts ---")
     try:
         # Use a temporary combined CSV for tools so they have the text and model names they need
         temp_tool_csv = csv_f + ".tmp"
         df_internal.to_csv(temp_tool_csv, index=False)
-
+        
         # Creating Averaged_csv
-        avg_f = csv_f.replace("_rundata.csv", "_averaged.csv")
         df_strict.to_csv(avg_f, index=False)
         
         # Only consider the number columns for averaging.
@@ -204,7 +208,7 @@ def main():
         df_avg = df_strict.groupby("concurrency", as_index=False)[number_columns].mean()
         df_avg.insert(0, "run_id", run_id)
         df_avg.to_csv(avg_f, index=False)
-        print(f"✅ Averaged metrics saved to: {avg_f}")
+        print(f"✅ Generated averaged metrics to: {avg_f}")
 
         generate_heatmap(temp_tool_csv, png_f)
         print(f"Generated heatmap to {png_f}")

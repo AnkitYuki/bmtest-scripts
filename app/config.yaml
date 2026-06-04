@@ -9,8 +9,10 @@ datasetConfig:
 
 inference_model:
   endpoint_type: openai_compatible
-  base_url: http://10.4.10.75:6080
+  #base_url: http://185.141.218.238:8080
+  base_url: http://10.4.10.75:6080 
   api_key: "EMPTY"
+  #model_name: meta-llama/Llama-3.3-70B-Instruct
   model_name: meta-llama/Meta-Llama-3-8B-Instruct
 
 judge_model:

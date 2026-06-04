@@ -1,7 +1,8 @@
 #!/bin/bash
 
+#DATASET="datasets/alpaca_squad_format.json"
 DATASET="datasets/squad_genai_perf_300_mixed.json"
-NPROMPTS=300
+NPROMPTS=10
 while true; do
     read -p "Did you update __METADATA__.json file? (y/n) " yn
     case $yn in
@@ -11,7 +12,7 @@ while true; do
     esac
 done
 
-export MOCK_RUN="no"
+export MOCK_RUN="yes"
 
  PREFIX="cw-ngpu-q"
 
