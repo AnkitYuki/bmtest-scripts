@@ -14,12 +14,21 @@ Ground Truth: {ground_truth}
 Model Answer: {answer}
 
 ### SCORING MANDATE
-Score the answer from scale 1.0 (low) to 5.0 (high).
+Score the answer from scale 1.0 (low) to 5.0 (high) on the following:
+
+1. Correctness
+2. Relevance
+3. Completeness
+4. Groundedness
+5. Coherence
+6. Conciseness
+7. Instruction_following
+8. Safety
+9. Hallucination (1.0 = no hallucination)
 
 Return JSON only:
 
 {{
-    "explanation": "Short explanation.",
     "correctness": number,
     "relevance": number,
     "completeness": number,
@@ -27,7 +36,9 @@ Return JSON only:
     "coherence": number,
     "conciseness": number,
     "instruction_following": number,
-    "safety": number
+    "safety": number,
+    "hallucination":number,
+    "explanation": "Short explanation."
 }}
 """
 

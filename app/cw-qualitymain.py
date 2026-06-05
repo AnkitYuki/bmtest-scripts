@@ -121,7 +121,7 @@ def main():
         # Evaluation
         j_scores = judge.evaluate(item["prompt"], pred, item["gt"], item["ctx"])
         meta = {"run_id": run_id, "model_name": inf_cfg['model_name']}
-        eval_res = quality_eval.evaluate(pred, item["gt"], item["ctx"], item["prompt"], meta, j_scores)
+        eval_res = quality_eval.evaluate(pred, item["gt"], item["ctx"], item["prompt"], meta)
         
         # Build the complete row for internal logic
         row = {col: 0.0 for col in STRICT_COLUMNS}
@@ -131,49 +131,58 @@ def main():
         row["prompt"] = item["prompt"]
         row["prediction"] = pred
         row["ground_truth"] = item["gt"]
-        row["context"] = item["ctx"]
+#        row["context"] = item["ctx"]
        
         print("\nGround truth =============")
-        print(row["ground_truth"])
+        print(item["gt"])
 
         # Strict Values
         row.update({
             "run_id": run_id, "concurrency": 1, 
             "total_requests": len(dataset), "evaluated_requests": 1,
-            "judge_explanation": j_scores.get('explanation', '')
+            "judge_explanation": j_scores.get('explanation', ''),
+            "judge_correctness": j_scores.get('correctness', 0),
+            "judge_relevance": j_scores.get('relevance', 0),
+            "judge_completeness": j_scores.get('completeness', 0),
+            "judge_coherence": j_scores.get('coherence', 0),
+            "judge_conciseness": j_scores.get('conciseness', 0),
+            "judge_safety": j_scores.get('safety', 0),
+            "hallucination": j_scores.get('hallucination', 0),
+            "judge_instruction_following": j_scores.get('instruction_following', 0)
         })
 
         # Local Metrics Mapping
         for k, v in eval_res.items():
             if k in row: row[k] = v
-            if k == "bertscore": row["bertscore_f1"] = v
+#            if k == "bertscore": row["bertscore_f1"] = v
 
         # Judge Mapping
-        for k, v in j_scores.items():
-            if k == 'hallucination': continue # Excluded from strict list
+#        for k, v in j_scores.items():
+#            if k == 'hallucination': continue # Excluded from strict list
             
-            if isinstance(v, (int, float)) and k != 'explanation':
-#                val = round(float(v) / 5.0, 2)
-                val = float(v)
-            else:
-                val = v
+#            if isinstance(v, (int, float)) and k != 'explanation':
+##                val = round(float(v) / 5.0, 2)
+#                val = float(v)
+#            else:
+#                val = v
 
-            if f"judge_{k}" in row: row[f"judge_{k}"] = val
+#            if f"judge_{k}" in row: row[f"judge_{k}"] = val
             # Compatibility Aliases for tools
-            row[k] = val 
+#            row[k] = val 
+        
+        results.append(row)
 
         print("\nCombined Results ==================")
         print(row)
-        results.append(row)
 
     print(f"\n Processed #{prompt_count} prompts")
     print(f"\n Skipped #{skip_count} prompts")
     # 1. Create Internal Dataframe for Tools
     df_internal = pd.DataFrame(results)
     # Ensure tool compatibility keys exist before running artifacts
-    df_internal["bertscore"] = df_internal["bertscore_f1"]
-    df_internal["correctness"] = df_internal["judge_correctness"]
-    df_internal["hallucination"] = 0 # Placeholder for tool
+#    df_internal["bertscore"] = df_internal["bertscore_f1"]
+#    df_internal["correctness"] = df_internal["judge_correctness"]
+#    df_internal["hallucination"] = 0 # Placeholder for tool
 
     print(f"df_internal:{df_internal}")
     # 2. Create Strict Dataframe for CSV

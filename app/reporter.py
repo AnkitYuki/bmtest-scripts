@@ -31,9 +31,9 @@ def generate_pdf_report(csv_file, output_file):
         ["Metric", "Average Score"],
         ["ROUGE-L", round(df["rougeL"].mean(), 3)],
         ["BLEU", round(df["bleu"].mean(), 3)],
-        ["BERTScore", round(df["bertscore"].mean(), 3)],
-        ["Correctness", round(df["correctness"].mean(), 3)],
-        ["Relevance", round(df["relevance"].mean(), 3)],
+        ["BERTScore", round(df["bertscore_f1"].mean(), 3)],
+        ["Correctness", round(df["judge_correctness"].mean(), 3)],
+        ["Relevance", round(df["judge_relevance"].mean(), 3)],
         ["Hallucination", round(df["hallucination"].mean(), 3)],
     ]
     table = Table(summary)

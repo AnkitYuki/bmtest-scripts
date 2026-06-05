@@ -1,8 +1,8 @@
 #!/bin/bash
 
-#DATASET="datasets/alpaca_squad_format.json"
-DATASET="datasets/squad_genai_perf_300_mixed.json"
-NPROMPTS=10
+DATASET="datasets/alpaca_squad_format.json"
+#DATASET="datasets/squad_genai_french300.json"
+NPROMPTS=5
 while true; do
     read -p "Did you update __METADATA__.json file? (y/n) " yn
     case $yn in

@@ -21,7 +21,7 @@ class QualityMetrics:
         # Lowercase and remove non-alphanumeric for fair comparison
         return re.findall(r'\w+', text.lower())
 
-    def evaluate(self, prediction, ground_truth, context, prompt, metadata, judge_scores):
+    def evaluate(self, prediction, ground_truth, context, prompt, metadata):
         # --- 1. Basic NLP Metrics ---
         if not prediction or not ground_truth or not str(prediction).strip() or not str(ground_truth).strip():
             results_rouge = {"rouge1": 0.0, "rouge2": 0.0, "rougeL": 0.0}
@@ -89,7 +89,6 @@ class QualityMetrics:
             "rougeL": results_rouge["rougeL"],
             "bleu": results_bleu["bleu"],
             "chrf": results_chrf["score"],
-            "bertscore": float(F1[0]),
             "bertscore_f1": float(F1[0]),
             "bertscore_precision": float(P[0]),
             "bertscore_recall": float(R[0]),
@@ -106,10 +105,4 @@ class QualityMetrics:
             "distinct_1": distinct_1,
             "empty_response": 1.0 if not prediction.strip() else 0.0,
             
-            # Judge Metrics
-            "correctness": judge_scores.get("correctness", 0),
-            "relevance": judge_scores.get("relevance", 0),
-            "completeness": judge_scores.get("completeness", 0),
-            "hallucination": judge_scores.get("hallucination", 0),
-            "explanation": judge_scores.get("explanation", "N/A")
             }
