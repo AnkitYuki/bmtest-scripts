@@ -13,7 +13,7 @@ logging.getLogger("transformers").setLevel(logging.ERROR)
 from heatmap import generate_heatmap
 from reporter import generate_pdf_report
 from inference import query_model
-from quality_metricstest import QualityMetrics 
+from quality_metrics import QualityMetrics 
 from llm_judge import LLMJudge
 
 # --- STRICT 39-COLUMN SCHEMA (Ordered as per guidelines) ---
@@ -120,6 +120,7 @@ def main():
 
         # Evaluation
         j_scores = judge.evaluate(item["prompt"], pred, item["gt"], item["ctx"])
+        print("Judge output:", j_scores)
         meta = {"run_id": run_id, "model_name": inf_cfg['model_name']}
         eval_res = quality_eval.evaluate(pred, item["gt"], item["ctx"], item["prompt"], meta)
         
@@ -131,7 +132,7 @@ def main():
         row["prompt"] = item["prompt"]
         row["prediction"] = pred
         row["ground_truth"] = item["gt"]
-#        row["context"] = item["ctx"]
+        row["context"] = item["ctx"]
        
         print("\nGround truth =============")
         print(item["gt"])
@@ -144,11 +145,13 @@ def main():
             "judge_correctness": j_scores.get('correctness', 0),
             "judge_relevance": j_scores.get('relevance', 0),
             "judge_completeness": j_scores.get('completeness', 0),
+            "judge_groundedness": j_scores.get('groundedness', 0),
             "judge_coherence": j_scores.get('coherence', 0),
             "judge_conciseness": j_scores.get('conciseness', 0),
             "judge_safety": j_scores.get('safety', 0),
             "hallucination": j_scores.get('hallucination', 0),
-            "judge_instruction_following": j_scores.get('instruction_following', 0)
+            "judge_instruction_following": j_scores.get('instruction_following', 0),
+            "judge_parse_error": j_scores.get("judge_parse_error", "")
         })
 
         # Local Metrics Mapping
